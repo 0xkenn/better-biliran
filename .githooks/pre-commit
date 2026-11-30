@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+# Git clients may not load the shell's Node.js environment.
+if [ -s "${NVM_DIR:-$HOME/.nvm}/nvm.sh" ]; then
+  . "${NVM_DIR:-$HOME/.nvm}/nvm.sh"
+  nvm use --silent
+fi
+
+printf '%s\n' 'Running pnpm check before commit...'
+exec pnpm check

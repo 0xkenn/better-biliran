@@ -21,3 +21,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
   `pnpm format` to format files.
 - Run `pnpm check` before handing off changes. Run `pnpm build` when changing application code,
   dependencies, or build configuration.
+- Enable the pre-commit hook in each clone with `pnpm hooks:install`. It runs `pnpm check` and
+  blocks the commit on failure.
+- The hook checks the working tree, including unstaged changes. Fix reported issues before
+  retrying the commit; after `pnpm format`, stage the updated files.
+- The hook loads `.nvmrc` when nvm is available. Otherwise, Node.js 24 and pnpm must be on the
+  Git client's PATH.

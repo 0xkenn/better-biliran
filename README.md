@@ -38,6 +38,7 @@ You'll need Node.js 24 and pnpm 12.9.1. From the project directory:
 ```bash
 nvm use
 pnpm install
+pnpm hooks:install
 pnpm dev
 ```
 
@@ -50,17 +51,18 @@ Start with `src/app/page.tsx` to edit the home page. The browser updates as you 
 
 ## Development Commands
 
-| Command             | Purpose                                                |
-| ------------------- | ------------------------------------------------------ |
-| `pnpm dev`          | Start the development server                           |
-| `pnpm lint`         | Check code with Oxlint; warnings fail the check        |
-| `pnpm lint:fix`     | Apply safe, automatic lint fixes                       |
-| `pnpm format`       | Format files with Oxfmt                                |
-| `pnpm format:check` | Check formatting without changing files                |
-| `pnpm typecheck`    | Generate Next.js route types and run TypeScript checks |
-| `pnpm check`        | Run lint, formatting, and type checks                  |
-| `pnpm build`        | Build the application for production                   |
-| `pnpm start`        | Serve the production build                             |
+| Command              | Purpose                                                 |
+| -------------------- | ------------------------------------------------------- |
+| `pnpm dev`           | Start the development server                            |
+| `pnpm lint`          | Check code with Oxlint; warnings fail the check         |
+| `pnpm lint:fix`      | Apply safe, automatic lint fixes                        |
+| `pnpm format`        | Format files with Oxfmt                                 |
+| `pnpm format:check`  | Check formatting without changing files                 |
+| `pnpm typecheck`     | Generate Next.js route types and run TypeScript checks  |
+| `pnpm check`         | Run lint, formatting, and type checks                   |
+| `pnpm hooks:install` | Enable this repository's Git hooks in the current clone |
+| `pnpm build`         | Build the application for production                    |
+| `pnpm start`         | Serve the production build                              |
 
 Oxlint checks JavaScript and TypeScript code, including React Hooks, Next.js conventions, and JSX
 accessibility. `pnpm typecheck` runs the TypeScript compiler separately.
@@ -71,6 +73,8 @@ Oxfmt skips generated files, build output, and the dependency lockfile.
 
 ```text
 better-biliran/
+├── .githooks/
+│   └── pre-commit           # Run checks before each commit
 ├── public/                 # Static assets
 ├── src/
 │   └── app/
@@ -96,9 +100,5 @@ As we add features, their code will go in `src/features/<feature>/`. Shared UI b
 Content research is part of the work. When adding service information, include the source and the
 date you checked it so others can verify the details.
 
-For code changes, run `pnpm check` before opening a pull request. Run `pnpm build` when changing
+For code changes, enable the commit hook with `pnpm hooks:install`. Run `pnpm build` when changing
 application code, dependencies, or build configuration. Describe what changed and how you checked it.
-
-## Acknowledgments
-
-[BetterSolano](https://github.com/BetterSolano/bettersolano) is a reference for the service directory and the organization of this README.
