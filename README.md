@@ -47,7 +47,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 `nvm use` selects the Node.js version in `.nvmrc`. If you don't use nvm, use Node.js 24 with your
 preferred version manager.
 
-Start with `src/app/page.tsx` to edit the home page. The browser updates as you save changes.
+Edit `src/features/coming-soon/pages/coming-soon-page.tsx` to change the holding page.
+`src/app/page.tsx` connects it to the home route. The browser updates as you save changes.
 
 ## Development Commands
 
@@ -77,10 +78,38 @@ better-biliran/
 │   └── pre-commit           # Run checks before each commit
 ├── public/                 # Static assets
 ├── src/
-│   └── app/
-│       ├── globals.css      # Global styles and Tailwind setup
-│       ├── layout.tsx       # Root layout, fonts, and metadata
-│       └── page.tsx         # Home page
+│   ├── app/                # Next.js routes and metadata
+│   │   ├── icon.tsx        # Browser icon
+│   │   ├── layout.tsx      # Root layout, fonts, and viewport settings
+│   │   └── page.tsx        # Home route and page metadata
+│   ├── assets/
+│   │   └── locales/
+│   │       └── en/
+│   │           └── translation.js  # English i18next resources
+│   ├── components/         # Reusable UI
+│   │   ├── branding/
+│   │   │   └── brand-logo.tsx
+│   │   └── layout/
+│   │       └── site-footer.tsx
+│   ├── features/           # Screens and code grouped by feature
+│   │   ├── accessibility/
+│   │   ├── coming-soon/
+│   │   │   └── pages/coming-soon-page.tsx
+│   │   ├── contact/
+│   │   ├── faq/
+│   │   ├── government/
+│   │   ├── home/
+│   │   ├── legal/
+│   │   ├── legislative/
+│   │   ├── news/
+│   │   ├── services/
+│   │   ├── sitemap/
+│   │   ├── statistics/
+│   │   └── transparency/
+│   ├── lib/
+│   │   └── i18n.ts         # i18next setup for Server Components
+│   └── styles/
+│       └── globals.css     # Global styles, brand colors, and Tailwind setup
 ├── .nvmrc                  # Node.js version
 ├── .oxfmtrc.json            # Formatter settings
 ├── .oxlintrc.json           # Lint rules
@@ -92,8 +121,22 @@ better-biliran/
 └── tsconfig.json           # TypeScript settings and import aliases
 ```
 
-As we add features, their code will go in `src/features/<feature>/`. Shared UI belongs in
-`src/components/`, while routes and metadata stay in `src/app/`. The `@/*` import alias points to `src/`.
+Each planned feature has `pages/` and `components/` folders. See the
+[feature guide](src/features/README.md) for their scope, planned routes, and translation groups.
+The public homepage currently uses the coming-soon feature.
+
+Keep each feature's screens in `src/features/<feature>/pages/` and its local UI in `components/`.
+Move UI into `src/components/` when it can be shared across features. Routes in `src/app/`
+compose those screens; global styles live in `src/styles/`. The `@/*` import alias points to `src/`.
+
+Add folders for hooks, data access, and utilities as they become necessary. Avoid a top-level
+`src/pages/` folder: Next.js reserves that name for its Pages Router, while this project uses App Router.
+
+Page text and metadata use i18next. Edit `src/assets/locales/en/translation.js` for English copy;
+`src/lib/i18n.ts` loads those resources and provides `getTranslations()` to Server Components.
+Translation keys are checked by TypeScript. English is the only configured language for now.
+Group strings by page or module, such as `comingSoon` and `footer`. Each page owns its title,
+description, and content strings; its route exports the corresponding metadata.
 
 ## Contributing
 
