@@ -1,7 +1,7 @@
 import { Icon } from "@/components/ui/icon";
 import type { OverviewCard } from "@/features/home/types";
-import { collection, generalFundBudget } from "@/features/home/data/home-data";
-import { municipalities } from "@/lib/public-data";
+import Link from "next/link";
+import { provinceOverview } from "@/lib/province-statistics";
 import { getTranslations } from "@/lib/i18n";
 
 export async function HomeOverview() {
@@ -83,14 +83,17 @@ export async function HomeOverview() {
         <dl className="mt-5 grid grid-cols-2 gap-x-5 gap-y-7 lg:grid-cols-4 lg:gap-8">
           {[
             {
-              value: String(municipalities.length).padStart(2, "0"),
+              value: provinceOverview.population.toLocaleString("en-PH"),
+              label: t("home.overview.population"),
+            },
+            {
+              value: String(provinceOverview.municipalities),
               label: t("home.overview.municipalityCount"),
             },
-            { value: collection.officialCount, label: t("home.overview.officialCount") },
-            { value: collection.contactCount, label: t("home.overview.contactCount") },
+            { value: provinceOverview.barangays, label: t("home.overview.barangays") },
             {
-              value: `₱${(generalFundBudget.total / 1_000_000_000).toFixed(2)}B`,
-              label: t("home.overview.budget"),
+              value: provinceOverview.households.toLocaleString("en-PH"),
+              label: t("home.overview.households"),
             },
           ].map((stat) => (
             <div
@@ -102,6 +105,12 @@ export async function HomeOverview() {
             </div>
           ))}
         </dl>
+        <Link
+          href="/statistics"
+          className="mt-6 inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4"
+        >
+          {t("home.overview.viewStatistics")}
+        </Link>
       </div>
     </section>
   );

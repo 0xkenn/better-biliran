@@ -122,6 +122,61 @@ inconsistent continuation heading in the source PDF, recorded in its notes.
 5. Check that source/contact references resolve, financial subtotals reconcile, and the JSON
    parses, then run `pnpm check`.
 
+## Municipality statistics
+
+`statistics/province.json` adds provincial census history (2010–2024), 2024 household
+counts, economic output (2022–2024 at constant 2018 prices), preliminary 2023 family
+income/expenditure, 2023 population poverty incidence, and selected January 2026 animal
+inventories. These are dated snapshots from PSA's February 2026 Biliran Quickstat and
+the 2024 OpenSTAT household table, not claims about the latest release. Source pages
+and units are retained; peso amounts reported in thousands are multiplied by 1,000.
+Average household size uses household population (183,674), not total population.
+Municipal household counts, economic sector shares and crop/fish production are not yet
+included. The `/statistics` page reuses existing school, municipality and budget records.
+
+`statistics/municipalities.json` contains all eight municipalities' **2024 POPCEN** population
+and barangay counts dated **July 31, 2025**, transcribed from PSA's PSGC municipality pages.
+Each record links to its own PSA entry in `sources.json`. The province overview sums these
+records: 184,095 residents and 132 barangays. These are dated counts, not live estimates.
+
+`education/schools.json` contains all **143 unique schools** listed across the three pages of
+DepEd's Biliran National Inventory Dashboard, retrieved December 1, 2026. Counts are derived
+from these records: Almeria 18, Biliran 14, Cabucgayan 14, Caibiran 19, Culaba 14, Kawayan 21,
+Maripipi 12, and Naval 31. They describe inventory coverage, not all schools, colleges, or
+current admissions availability. The dashboard's clock-based timestamp is not a reference year.
+
+The dashboard does not identify municipalities. School IDs were joined to DepEd's FY 2025
+MOOE allocation tables (108 matches) and SY 2020-2021 address masterlist (35 remaining matches,
+PDF pages 311-313). Each record retains its location source, PDF page, source name, and NID
+page. Overlapping location assignments agree. Older location evidence remains explicit.
+School names and IDs are displayed as listed by NID; project statuses are not used.
+
+School levels are matched by ID to the curricular-offering column of the SY 2020–2021
+masterlist (PDF pages 311–313). All 143 IDs match: 120 `Purely ES` (elementary), 20 `JHS
+with SHS` (secondary), and 3 `ES and JHS (K to 10)` (integrated). Each record retains
+`levelEvidence` with the source ID, school year, PDF page and original offering. These
+are historical classifications, not verified current offerings. Integrated schools are
+counted once in a separate group. The page shows the reference year and source link.
+
+The homepage's map uses the user-supplied `biliran-municipalities-3d-unlabeled.svg`, retained in
+`src/assets/maps/`. Its surface paths are mapped to municipality names by geographic position
+in `src/features/municipalities/data/municipality-map-paths.ts`. Geometry and blue fills are preserved;
+the component adds interaction, focus states, and selection labels. The SVG is illustrative,
+not an authoritative boundary dataset.
+
+The municipality explorer belongs to `src/features/municipalities/` and is shared by the
+homepage and the dedicated `/municipalities` page. All selections display details inline.
+The homepage uses the split layout; the dedicated page centers the map above the selectors
+and displays school groups across the full width beneath local statistics and leaders.
+
+### Service research starting points
+
+The province's [Citizen's Charter page](https://biliran.gov.ph/citizens-charter/) links to
+[a document labeled 2026](https://biliran.gov.ph/wp-content/uploads/2026/04/PGBiliran-Citizens-charter-1-1-2026-compressed.pdf).
+The link has been located; its service requirements, fees, and processing times have not
+yet been reviewed or transcribed. Use this document as a starting point for the future
+Services directory, and distinguish provincial services from municipal and national services.
+
 Published civic information belongs here; interface translations remain in
 `src/assets/locales`. Personal PhilSys records and identity information are not part of this
-collection. Public PSA statistics can be added later with their own source and reference year.
+collection.

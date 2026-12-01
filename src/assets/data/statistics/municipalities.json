@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Population from 2024 POPCEN and barangay counts as of 31 July 2025, as displayed on PSA PSGC municipality pages.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "almeria",
+      "name": "Almeria",
+      "psgcCode": "0807801000",
+      "population": 18716,
+      "populationYear": 2024,
+      "barangayCount": 13,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-almeria"]
+    },
+    {
+      "id": "biliran",
+      "name": "Biliran",
+      "psgcCode": "0807802000",
+      "population": 18721,
+      "populationYear": 2024,
+      "barangayCount": 11,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-biliran"]
+    },
+    {
+      "id": "cabucgayan",
+      "name": "Cabucgayan",
+      "psgcCode": "0807803000",
+      "population": 21923,
+      "populationYear": 2024,
+      "barangayCount": 13,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-cabucgayan"]
+    },
+    {
+      "id": "caibiran",
+      "name": "Caibiran",
+      "psgcCode": "0807804000",
+      "population": 24444,
+      "populationYear": 2024,
+      "barangayCount": 17,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-caibiran"]
+    },
+    {
+      "id": "culaba",
+      "name": "Culaba",
+      "psgcCode": "0807805000",
+      "population": 13563,
+      "populationYear": 2024,
+      "barangayCount": 17,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-culaba"]
+    },
+    {
+      "id": "kawayan",
+      "name": "Kawayan",
+      "psgcCode": "0807806000",
+      "population": 21422,
+      "populationYear": 2024,
+      "barangayCount": 20,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-kawayan"]
+    },
+    {
+      "id": "maripipi",
+      "name": "Maripipi",
+      "psgcCode": "0807807000",
+      "population": 6070,
+      "populationYear": 2024,
+      "barangayCount": 15,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-maripipi"]
+    },
+    {
+      "id": "naval",
+      "name": "Naval",
+      "psgcCode": "0807808000",
+      "population": 59236,
+      "populationYear": 2024,
+      "barangayCount": 26,
+      "barangaysAsOf": "2025-07-31",
+      "sourceIds": ["psa-psgc-naval"]
+    }
+  ],
+  "gaps": [
+    "Map geometry was supplied by the user and is a simplified illustration, not an authoritative boundary dataset."
+  ]
+}

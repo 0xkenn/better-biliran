@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": { "name": "Province of Biliran", "level": "province", "countryCode": "PH" },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Selected dated provincial statistics from PSA OpenSTAT and the February 2026 Biliran Quickstat. This is a historical snapshot, not a live or exhaustive statistical series.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "population",
+      "unit": "persons",
+      "sourceIds": ["psa-biliran-quickstat-feb-2026"],
+      "sourcePage": 2,
+      "values": [
+        { "year": 2010, "value": 161760 },
+        { "year": 2015, "value": 171612 },
+        { "year": 2020, "value": 179312 },
+        { "year": 2024, "value": 184095 }
+      ]
+    },
+    {
+      "id": "households",
+      "unit": "households",
+      "sourceIds": ["psa-households-2024"],
+      "values": [{ "year": 2024, "value": 44802 }]
+    },
+    {
+      "id": "household-population",
+      "unit": "persons",
+      "sourceIds": ["psa-households-2024"],
+      "values": [{ "year": 2024, "value": 183674 }]
+    },
+    {
+      "id": "economic-output",
+      "unit": "PHP at constant 2018 prices",
+      "sourceIds": ["psa-biliran-quickstat-feb-2026"],
+      "sourcePage": 2,
+      "values": [
+        { "year": 2022, "value": 16185222000 },
+        { "year": 2023, "value": 17250313000 },
+        { "year": 2024, "value": 18294936000 }
+      ],
+      "notes": ["Source values in thousands of pesos multiplied by 1000."]
+    },
+    {
+      "id": "family-income",
+      "unit": "PHP per family per year",
+      "sourceIds": ["psa-biliran-quickstat-feb-2026"],
+      "sourcePage": 2,
+      "values": [{ "year": 2023, "value": 307110 }],
+      "notes": ["Preliminary. Source in thousands of pesos multiplied by 1000."]
+    },
+    {
+      "id": "family-expenditure",
+      "unit": "PHP per family per year",
+      "sourceIds": ["psa-biliran-quickstat-feb-2026"],
+      "sourcePage": 2,
+      "values": [{ "year": 2023, "value": 216820 }],
+      "notes": ["Preliminary. Source in thousands of pesos multiplied by 1000."]
+    },
+    {
+      "id": "poverty-population",
+      "unit": "percent of population",
+      "sourceIds": ["psa-biliran-quickstat-feb-2026"],
+      "sourcePage": 1,
+      "values": [{ "year": 2023, "value": 13.1 }]
+    },
+    {
+      "id": "livestock",
+      "unit": "heads",
+      "asOf": "2026-01",
+      "sourceIds": ["psa-biliran-quickstat-feb-2026"],
+      "sourcePage": 2,
+      "values": [
+        { "year": 2026, "label": "carabao", "value": 3148 },
+        { "year": 2026, "label": "cattle", "value": 3650 },
+        { "year": 2026, "label": "goats", "value": 6242 },
+        { "year": 2026, "label": "swine", "value": 16151 },
+        { "year": 2026, "label": "chickens", "value": 118220 }
+      ]
+    }
+  ],
+  "gaps": [
+    "Municipal household counts have not been transcribed.",
+    "Economic sector shares, crop and fish production, and newer poverty estimates have not been incorporated. Dates shown are the reference periods, not the retrieval date."
+  ]
+}
