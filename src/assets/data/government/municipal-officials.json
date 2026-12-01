@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Mayors and vice mayors for all eight Biliran municipalities, based on the DBM 2026 Government Directory and dated official reports. This is not a complete municipal personnel directory.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "maria-sale",
+      "name": "Maria B. Sale",
+      "position": "Municipal Mayor",
+      "municipality": "Almeria",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "richard-jaguros",
+      "name": "Richard D. Jaguros",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Almeria",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "grace-casil",
+      "name": "Grace J. Casil",
+      "position": "Municipal Mayor",
+      "municipality": "Biliran",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "benedicto-corpin",
+      "name": "Benedicto E. Corpin",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Biliran",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "gemma-adobo",
+      "name": "Gemma G. Adobo",
+      "position": "Municipal Mayor",
+      "municipality": "Cabucgayan",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 directory and November 17, 2026 PIA report",
+      "sourceIds": ["dbm-government-directory-2026", "kasabangan-road-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "theodore-cordeta",
+      "name": "Theodore D. Cordeta",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Cabucgayan",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "rhodessa-revita",
+      "name": "Rhodessa D. Revita",
+      "position": "Municipal Mayor",
+      "municipality": "Caibiran",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "linda-baleyos",
+      "name": "Linda V. Baleyos",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Caibiran",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "humphrey-olimba",
+      "name": "Humphrey B. Olimba",
+      "position": "Municipal Mayor",
+      "municipality": "Culaba",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "lesli-ann-uyvico-jayme",
+      "name": "Lesli Ann Uyvico-Jayme",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Culaba",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "rodolfo-espina-sr",
+      "name": "Rodolfo J. Espina, Sr.",
+      "position": "Municipal Mayor",
+      "municipality": "Kawayan",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 directory and January 26, 2026 event reported February 15, 2026",
+      "sourceIds": ["dbm-government-directory-2026", "up-ait-kawayan-partnership-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "jake-espina",
+      "name": "Jake S. Espina",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Kawayan",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "January 26, 2026 event reported February 15, 2026",
+      "sourceIds": ["dbm-government-directory-2026", "up-ait-kawayan-partnership-2026"],
+      "notes": [
+        "The DBM 2026 directory lists Tani S. Patiño as vice mayor. This record follows UP Asian Institute of Tourism's dated firsthand account, which identifies Jake S. Espina as vice mayor at its January 26, 2026 municipal partnership event. The conflicting directory entry is retained here for review."
+      ]
+    },
+    {
+      "id": "joseph-caingcoy",
+      "name": "Joseph C. Caingcoy",
+      "position": "Municipal Mayor",
+      "municipality": "Maripipi",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "getulio-casio",
+      "name": "Getulio A. Casio",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Maripipi",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "gretchen-stephanie-espina",
+      "name": "Gretchen Stephanie M. Espina",
+      "position": "Municipal Mayor",
+      "municipality": "Naval",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 directory and October 21, 2026 provincial report",
+      "sourceIds": ["dbm-government-directory-2026", "education-assistance-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    },
+    {
+      "id": "nick-arthur-parilla",
+      "name": "Nick Arthur V. Parilla",
+      "position": "Municipal Vice Mayor",
+      "municipality": "Naval",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "evidencePeriod": "2026 government directory",
+      "sourceIds": ["dbm-government-directory-2026"],
+      "sourceLocation": {
+        "pdfPage": 241,
+        "printedPage": "237"
+      },
+      "notes": []
+    }
+  ],
+  "gaps": [
+    "Municipal council members, ex-officio members, appointed department heads and barangay officials have not yet been verified or collected.",
+    "The directory identifies officials in its 2026 edition but does not establish exact term dates or a common date for every municipal entry. Term labels and contact IDs remain null.",
+    "A source check on December 1, 2026 does not establish that no changes occurred after the source evidence dates.",
+    "Kawayan vice mayor sources conflict; the record uses the dated UP Asian Institute of Tourism event report and documents the differing DBM entry."
+  ]
+}

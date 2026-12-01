@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Source catalogue for this collection. A check date records retrieval, not necessarily the date a fact became current.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "province-contacts",
+      "title": "Provincial contact directory and emergency hotlines",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/contact-us/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "governor-profile",
+      "title": "About the Governor",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/about-the-governor/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "governor-office",
+      "title": "Office of the Governor",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/provincial-offices/office-of-the-governor/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "congressman-profile",
+      "title": "The Congressman",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/the-congressman/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "sp-office",
+      "title": "Office of the Sangguniang Panlalawigan",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/provincial-offices/office-of-the-sangguniang-panlalawigan/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "sp-launch",
+      "title": "Official legislative website launch",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/2026/05/18/sangguniang-panlalawigan-ng-biliran-launches-official-website/",
+      "publishedAt": "2026-05-18",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "sp-members",
+      "title": "Public legislative membership directory",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "retrieval": {
+        "url": "https://api.bp-sangguniangpanlalawigan.com/api/v1/Files/PublicGetAuthorwithFiles",
+        "method": "POST",
+        "body": {},
+        "sha256": "274cd856f0983dbf54ec1f5fc46157aefbaaf8c9ee52754d8e98e5e0d5c38b09"
+      },
+      "notes": [
+        "Public endpoint used by the official website. Only the 2025–2028 roster was selected; administrative metadata and biographies were omitted."
+      ]
+    },
+    {
+      "id": "sp-archive",
+      "title": "Public ordinance and resolution archive",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "retrieval": {
+        "url": "https://api.bp-sangguniangpanlalawigan.com/api/v1/Files/GetPublicData",
+        "method": "POST",
+        "body": {},
+        "sha256": "1183319df8c590716d823926e501401c6a47b5958fc0fd8a621fb99d244ed34f"
+      },
+      "notes": [
+        "Selected document numbers and dates were checked against the downloaded PDFs. Archive dates are not necessarily session dates."
+      ]
+    },
+    {
+      "id": "full-disclosure",
+      "title": "Full Disclosure: provincial financial reports",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/full-disclosure/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Report links were read from the live page HTML; search-engine copies had fewer quarters. Listed links are not proof that every linked document has been reviewed."
+      ]
+    },
+    {
+      "id": "annual-budget-2026",
+      "title": "Annual Budget 2026 — Budget of Expenditures and Sources of Financing, General Fund",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://docs.google.com/spreadsheets/d/1irXUfR7WA1fC32dW1BE-H4qecwA7ivzK/edit",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "linkedFromSourceId": "full-disclosure",
+      "retrieval": {
+        "url": "https://docs.google.com/spreadsheets/d/1irXUfR7WA1fC32dW1BE-H4qecwA7ivzK/export?format=xlsx",
+        "method": "GET",
+        "sha256": "f8f9aea6eacb876273c8c74c23f02eadcd8a0615b7a3a7df873e4144ba550edf"
+      },
+      "notes": [
+        "Read stored numeric values in the original XLSX, Sheet1. The CSV conversion breaks external formula references. Values were rounded to centavos without recalculating external links."
+      ]
+    },
+    {
+      "id": "sre-q3-2026",
+      "title": "Statement of Receipts and Expenditures — Q3, 2026",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://docs.google.com/spreadsheets/d/1iN5mQpZJf0WBLR09C0UFbVM5eHwybgq5/edit?gid=988820602",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "linkedFromSourceId": "full-disclosure",
+      "retrieval": {
+        "url": "https://docs.google.com/spreadsheets/d/1iN5mQpZJf0WBLR09C0UFbVM5eHwybgq5/export?format=csv&gid=988820602",
+        "method": "GET",
+        "sha256": "4fa820bb89b96c71164918ed661c0c383059bddca9358fab3de1585f01422e43"
+      },
+      "notes": [
+        "Column E contains targets/appropriations; F, G and H contain reported General Fund, SEF and combined amounts. The report labels its period Q3, 2026 without explicitly stating quarter-only versus cumulative."
+      ]
+    },
+    {
+      "id": "provincial-accounting-office",
+      "title": "Provincial Accounting Office",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/provincial-offices/provincial-accounting-office/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "provincial-budget-office",
+      "title": "Provincial Budget Office",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/provincial-offices/provincial-budget-office/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "provincial-planning-and-development-office",
+      "title": "Provincial Planning and Development Office",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/provincial-offices/provincial-planning-and-development-office/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "provincial-treasurers-office",
+      "title": "Provincial Treasurer's Office",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/provincial-offices/provincial-treasurers-office/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "coa-sef-index",
+      "title": "Biliran Compliance Audit Report 2024 — SEF",
+      "publisher": "Commission on Audit",
+      "url": "https://www.coa.gov.ph/wpfd_file/biliran-compliance-audit-report-2024/",
+      "publishedAt": "2025-06-03",
+      "checkedAt": "2026-12-01",
+      "accessStatus": "search-index-only; direct page returned HTTP 403"
+    },
+    {
+      "id": "dbm-besf-f12",
+      "title": "BESF 2026, Table F.12 — Statement of Receipts and Expenditures, by Province",
+      "publisher": "Department of Budget and Management",
+      "url": "https://www.dbm.gov.ph/wp-content/uploads/BESF/BESF2026/F12.pdf",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "accessStatus": "downloaded; title checked; figures not extracted"
+    },
+    {
+      "id": "ordinance-2025-25",
+      "title": "Provincial Ordinance No. 25, series of 2025",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665352_1776665350073_ProvOrd%20No%2025%20S%202025.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "be9f97e17041f1372b2a4fc61e23bd5fa3a6125cc817e67437a7e760936b175d",
+      "reviewedPages": [1, 7],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "ordinance-2025-26",
+      "title": "Provincial Ordinance No. 26, series of 2025",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665492_1776665488737_ProvOrd%20No%2026%20S%202025.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "6c47f8c62eab0b8b18a8955d3d7ec7f9aa20a705b46c8d189b90e37e2d97b12b",
+      "reviewedPages": [1, 10],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "ordinance-2025-27",
+      "title": "Provincial Ordinance No. 27, series of 2025",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665697_1776665694943_ProvOrd%20No%2027%20s%202025.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "dfe1c2c6c9343195f5946d6f6b992c04f36866bef71d3280b6b273846929369c",
+      "reviewedPages": [1, 8],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "ordinance-2025-28",
+      "title": "Provincial Ordinance No. 28, series of 2025",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665880_1776665877333_ProvOrd%20No%2028%20S%202025.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "5eeaeb6e9c6620cfab95df234d20c78c95d7efc5ea601d7c29b54e5905f7d289",
+      "reviewedPages": [1, 6],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "ordinance-2025-29",
+      "title": "Provincial Ordinance No. 29, series of 2025",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776667434_1776667429583_ProvOrd%20No%2029%20S%202025.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "3db2f4d1a5f9be51fa73e01476e8eb0b56187f853220e6c0bfbfcb632f3f3981",
+      "reviewedPages": [1, 24],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "ordinance-2025-30",
+      "title": "Provincial Ordinance No. 30, series of 2025",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776667972_1776667967309_ProvOrd%20No%2030%20S%202025.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "74dea40a2a3cfc4c2a12bbc459cea4253eb463445332d8e31927b43fa7229995",
+      "reviewedPages": [1, 34],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "resolution-2026-356",
+      "title": "Resolution No. 356, series of 2026",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-08-26/1787706317_1787706315647_ResNo%20356%20S%202026.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "910eea3c54e6feb2fd4564eea086f970544c36f3738dad0ad66179102163b878",
+      "reviewedPages": [1, 3],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "resolution-2026-358",
+      "title": "Resolution No. 358, series of 2026",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788229813_1788229810590_ResNo%20358%20S%202026.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "cb0e1845b05d605543e9c0bfcdca3bfd6382fe14716d92552c76ed1bdcfa3ab0",
+      "reviewedPages": [1, 3],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "resolution-2026-361",
+      "title": "Resolution No. 361, series of 2026",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788229991_1788229989022_ResNo%20361%20S%202026.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "f801dac2bfac270bc91eeae5241ccd57f21df51912bcf8c92a4d6c1385d10ec8",
+      "reviewedPages": [1, 3],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "resolution-2026-363",
+      "title": "Resolution No. 363, series of 2026",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788230114_1788230112437_ResNo%20363%20S%202026.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "5570ee554804b2903cc58145bdb9389645094fcd14a4b642ab9dcb3126d6970f",
+      "reviewedPages": [1, 3],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "resolution-2026-374",
+      "title": "Resolution No. 374, series of 2026",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788230937_1788230935107_ResNo%20374%20S%202026.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "1f5341147d78b72326a47d75f269894f8c915e25e3af410adacce8bca378e0ae",
+      "reviewedPages": [1, 3],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "resolution-2026-375",
+      "title": "Resolution No. 375, series of 2026",
+      "publisher": "Sangguniang Panlalawigan of Biliran",
+      "url": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788230985_1788230982628_ResNo%20375%20S%202026.pdf.gz",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "gzip-compressed-pdf",
+      "linkedFromSourceId": "sp-archive",
+      "documentSha256": "66c36f2374b8eca72b7f2876b8a1adbce6cfdd05bf1ee682be4b1d54f2c574c5",
+      "reviewedPages": [1, 4],
+      "notes": [
+        "Title/session page and signature page checked. This catalogue does not reproduce or interpret the full legal text."
+      ]
+    },
+    {
+      "id": "safe-biliran-2026",
+      "title": "Project SAFE Biliran",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/2026/11/05/project-safe-biliran-stray-dogs-no-more/",
+      "publishedAt": "2026-11-05",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "education-assistance-2026",
+      "title": "Tabang sa Edukasyon high school assistance",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/2026/10/21/tabang-sa-edukasyon-laban-ng-ating-kinabukasan/",
+      "publishedAt": "2026-10-21",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "water-program-2026",
+      "title": "Water for Every Biliranon",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/2026/10/20/water-for-every-biliranon/",
+      "publishedAt": "2026-10-20",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "surgical-caravan-2026",
+      "title": "Head and Neck Surgical Caravan announcement",
+      "publisher": "Provincial Government of Biliran",
+      "url": "https://biliran.gov.ph/2026/10/22/isang-magandang-balita-mula-sa-pamahalaang-panlalawigan-ng-biliran-at-biliran-provincial-hospital/",
+      "publishedAt": "2026-10-22",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "school-buildings-2026",
+      "title": "Biliran classroom construction program",
+      "publisher": "Philippine Information Agency",
+      "url": "https://pia.gov.ph/news/biliran-fast-tracks-p217-51-m-school-building-projects-through-province-congress-partnership/",
+      "publishedAt": "2026-08-04",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kasabangan-road-2026",
+      "title": "Kasabangan farm-to-market road rehabilitation",
+      "publisher": "Philippine Information Agency",
+      "url": "https://pia.gov.ph/news/475-agrarian-reform-beneficiaries-in-biliran-thank-pbbm-dar-for-p19-8-m-aid/",
+      "publishedAt": "2026-11-17",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ungali-road-2026",
+      "title": "Completed access road in Sitio Anas, Ungali",
+      "publisher": "Philippine Information Agency",
+      "url": "https://pia.gov.ph/news/dpwh-roads-set-stage-for-livable-communities-in-eastern-visayas/",
+      "publishedAt": "2026-06-24",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "biliran-bridge-2026",
+      "title": "Biliran Bridge rehabilitation and proposed upgrades",
+      "publisher": "Philippine Information Agency",
+      "url": "https://pia.gov.ph/news/dpwh-advances-biliran-bridge-upgrade-to-support-growth-mobility/",
+      "publishedAt": "2026-06-23",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "dbm-government-directory-2026",
+      "title": "2026 Government Directory — Biliran municipal mayors and vice mayors",
+      "publisher": "Department of Budget and Management",
+      "url": "https://www.dbm.gov.ph/wp-content/uploads/AboutDBM/2026-Government-Directory.pdf",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "format": "pdf",
+      "documentSha256": "22e83e78ac90155346617ab77d3ead54ea0a114bf89a03c198e51396080cad9a",
+      "reviewedPages": [241],
+      "notes": [
+        "Biliran municipal entries are on printed page 237, PDF page 241 (one-based). Names were transcribed from the table; capitalization was normalized.",
+        "The edition is labeled 2026; exact publication and municipal entry update dates were not established.",
+        "The Kawayan vice mayor entry conflicts with a dated UP Asian Institute of Tourism report. The municipal record follows the latter and preserves the discrepancy in its notes."
+      ]
+    },
+    {
+      "id": "up-ait-kawayan-partnership-2026",
+      "title": "UP Diliman partnership with the Municipality of Kawayan through UP Asian Institute of Tourism",
+      "publisher": "University of the Philippines Diliman — Asian Institute of Tourism",
+      "url": "https://ait.upd.edu.ph/2026/02/15/university-of-the-philippines-diliman-has-established-a-partnership-with-the-municipality-of-kawayan-in-biliran-eastern-visayas-through-the-up-asian-institute-of-tourism-up-ait/",
+      "publishedAt": "2026-02-15",
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "The institute reports its January 26, 2026 municipal visit and names Mayor Rodolfo J. Espina, Sr. and Vice Mayor Jake S. Espina."
+      ]
+    }
+  ],
+  "gaps": [
+    "Some official web pages are undated. Date-specific evidence and limitations are retained in the referring records."
+  ]
+}

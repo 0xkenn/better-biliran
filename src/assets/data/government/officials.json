@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Officials named in the official provincial directory, 2025–2028 legislative roster, 2026 budget, and selected signed resolutions.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "rogelio-espina",
+      "name": "Rogelio J. Espina",
+      "position": "Governor",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": null,
+      "contactId": "governor-office",
+      "evidencePeriod": "2026 budget and undated official profile",
+      "sourceIds": ["governor-profile", "annual-budget-2026"],
+      "notes": []
+    },
+    {
+      "id": "gerardo-espina-jr",
+      "name": "Gerardo J. Espina, Jr.",
+      "position": "Representative, Biliran Lone District",
+      "selectionType": "elected",
+      "termLabel": null,
+      "district": "Lone District of Biliran",
+      "contactId": "congressional-district-office",
+      "evidencePeriod": "2026-08-04",
+      "sourceIds": ["congressman-profile", "school-buildings-2026"],
+      "notes": ["National legislator representing Biliran; not a provincial executive."]
+    },
+    {
+      "id": "roselyn-espina-paras",
+      "name": "Roselyn J. Espina-Paras",
+      "position": "Vice Governor / Presiding Officer",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "brigido-caneja-iii",
+      "name": "Brigido C. Caneja III",
+      "position": "Board Member / Majority Floor Leader",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "1st District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "lucille-curso-roa",
+      "name": "Lucille C. Curso-Roa",
+      "position": "Board Member",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "1st District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "miguel-casas-jr",
+      "name": "Miguel J. Casas, Jr.",
+      "position": "Board Member / Assistant Majority Floor Leader",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "1st District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "manolo-rubi",
+      "name": "Manolo D. Rubi",
+      "position": "Board Member",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "1st District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "carlos-chan",
+      "name": "Carlos L. Chan",
+      "position": "Board Member / Minority Floor Leader",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "2nd District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "allan-paul-tubis",
+      "name": "Allan Paul U. Tubis",
+      "position": "Board Member / Assistant Minority Floor Leader",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "2nd District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "nilo-penaflor",
+      "name": "Nilo P. Peñaflor",
+      "position": "Board Member",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "2nd District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "lorenzo-reveldez-jr",
+      "name": "Lorenzo A. Reveldez, Jr.",
+      "position": "Board Member",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": "2nd District",
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "jose-antonio-paras",
+      "name": "Jose Antonio E. Paras",
+      "position": "Ex-officio Board Member / PCL President",
+      "selectionType": "ex-officio",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "nimfa-villegas",
+      "name": "Nimfa M. Villegas",
+      "position": "Ex-officio Board Member / ABC President",
+      "selectionType": "ex-officio",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "verne-symonn-roa",
+      "name": "Verne Symonn C. Roa",
+      "position": "Ex-officio Board Member / SK President",
+      "selectionType": "ex-officio",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": "sp-office",
+      "evidencePeriod": "2025–2028 roster; July 9, 2026 session attendance",
+      "sourceIds": ["sp-members", "sp-office", "resolution-2026-358"],
+      "notes": ["Contact is the shared legislative office, not a personal telephone number."]
+    },
+    {
+      "id": "ma-minerva-espadilla",
+      "name": "Ma. Minerva S. Espadilla",
+      "position": "Provincial Treasurer",
+      "selectionType": "appointed",
+      "termLabel": null,
+      "district": null,
+      "contactId": "treasurer-office",
+      "evidencePeriod": "Signatories to the published CY 2026 budget",
+      "sourceIds": ["annual-budget-2026"],
+      "notes": [
+        "Appointment date and any subsequent personnel changes were not independently established."
+      ]
+    },
+    {
+      "id": "maria-jeane-bornillo",
+      "name": "Maria Jeane Q. Bornillo",
+      "position": "Provincial Budget Officer — OIC",
+      "selectionType": "appointed",
+      "termLabel": null,
+      "district": null,
+      "contactId": "budget-office",
+      "evidencePeriod": "Signatories to the published CY 2026 budget",
+      "sourceIds": ["annual-budget-2026"],
+      "notes": [
+        "Appointment date and any subsequent personnel changes were not independently established."
+      ]
+    },
+    {
+      "id": "hossana-gomez",
+      "name": "Hossana E. Gomez",
+      "position": "Provincial Planning and Development Coordinator",
+      "selectionType": "appointed",
+      "termLabel": null,
+      "district": null,
+      "contactId": "planning-office",
+      "evidencePeriod": "Signatories to the published CY 2026 budget",
+      "sourceIds": ["annual-budget-2026"],
+      "notes": [
+        "Appointment date and any subsequent personnel changes were not independently established."
+      ]
+    },
+    {
+      "id": "charina-garces",
+      "name": "Charina M. Garces",
+      "position": "Provincial Accountant",
+      "selectionType": "appointed",
+      "termLabel": null,
+      "district": null,
+      "contactId": "accounting-office",
+      "evidencePeriod": "Signatories to the published CY 2026 budget",
+      "sourceIds": ["annual-budget-2026"],
+      "notes": [
+        "Appointment date and any subsequent personnel changes were not independently established."
+      ]
+    },
+    {
+      "id": "cresencio-victoria-jr",
+      "name": "Cresencio S. Victoria, Jr.",
+      "position": "Secretary to the Sangguniang Panlalawigan",
+      "selectionType": "appointed",
+      "termLabel": null,
+      "district": null,
+      "contactId": "sp-office",
+      "evidencePeriod": "Certification in Resolution 358, series of 2026",
+      "sourceIds": ["resolution-2026-358"],
+      "notes": []
+    },
+    {
+      "id": "joyce-caneja",
+      "name": "Joyce P. Caneja",
+      "position": "Chief of Hospital, Biliran Provincial Hospital",
+      "selectionType": "appointed",
+      "termLabel": null,
+      "district": null,
+      "contactId": "provincial-hospital",
+      "evidencePeriod": "Resolution 374, session of July 23, 2026",
+      "sourceIds": ["resolution-2026-374"],
+      "notes": []
+    }
+  ],
+  "gaps": [
+    "This is a sourced selection, not a complete personnel or appointment register.",
+    "The official legislative roster contains the vice governor, eight elected board members and three ex-officio members. No additional seats or names were inferred.",
+    "Exact legal term commencement dates are omitted; source pages use July 1 and were not independently reconciled with election records."
+  ]
+}

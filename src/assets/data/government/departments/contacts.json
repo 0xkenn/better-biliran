@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Selected provincial offices, the congressional district office, and emergency/service numbers published by the province.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "governor-office",
+      "name": "Office of the Governor",
+      "category": "provincial-office",
+      "phones": ["(053) 500-0138", "(053) 507-9297"],
+      "emails": ["governorsoffice.biliran@gmail.com"],
+      "address": "Capitol Compound, Brgy. Calumpang, Naval, Biliran",
+      "website": "https://biliran.gov.ph/",
+      "socialLinks": [
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/provincialgovernmentofbiliran"
+        }
+      ],
+      "sourceIds": ["province-contacts", "governor-office"],
+      "notes": []
+    },
+    {
+      "id": "sp-office",
+      "name": "Office of the Sangguniang Panlalawigan",
+      "category": "provincial-office",
+      "phones": ["(053) 500-4121"],
+      "emails": ["spsecretary.biliran2019@gmail.com"],
+      "address": "Sangguniang Panlalawigan Building, Capitol Compound, Brgy. Calumpang, Naval, Biliran",
+      "website": "https://bp-sangguniangpanlalawigan.com/",
+      "socialLinks": [],
+      "sourceIds": ["sp-office"],
+      "notes": ["Whitespace removed from the email address as displayed by the source."]
+    },
+    {
+      "id": "congressional-district-office",
+      "name": "Office of the Representative, Biliran Lone District",
+      "category": "national-office",
+      "phones": ["+63535078178"],
+      "emails": ["cong.gerryespina.jr@gmail.com"],
+      "address": "Ground Floor GSE Bldg IV, Villa Asuncion, Brgy. Calumpang, Naval, Biliran",
+      "website": "https://biliran.gov.ph/the-congressman/",
+      "socialLinks": [],
+      "sourceIds": ["congressman-profile"],
+      "notes": [
+        "Provincial district office contact. The malformed Manila telephone number on the source page was omitted."
+      ]
+    },
+    {
+      "id": "accounting-office",
+      "name": "Provincial Accounting Office",
+      "category": "provincial-office",
+      "phones": ["(053) 500-0081"],
+      "emails": ["bilprov92acctg@gmail.com"],
+      "address": "Capitol Compound, Brgy. Calumpang, Naval, Biliran",
+      "website": "https://biliran.gov.ph/provincial-offices/provincial-accounting-office/",
+      "socialLinks": [],
+      "sourceIds": ["provincial-accounting-office"],
+      "notes": ["Whitespace removed from the published email address."]
+    },
+    {
+      "id": "budget-office",
+      "name": "Provincial Budget Office",
+      "category": "provincial-office",
+      "phones": ["(053) 500-9577"],
+      "emails": ["budgetoffice.biliran@gmail.com"],
+      "address": "2nd Floor, Capitol Main Building, Capitol Compound, Brgy. Calumpang, Naval, Biliran",
+      "website": "https://biliran.gov.ph/provincial-offices/provincial-budget-office/",
+      "socialLinks": [
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/profile.php?id=100063883848959"
+        }
+      ],
+      "sourceIds": ["provincial-budget-office"],
+      "notes": ["Whitespace removed from the published email address."]
+    },
+    {
+      "id": "planning-office",
+      "name": "Provincial Planning and Development Office",
+      "category": "provincial-office",
+      "phones": ["(053) 500-0032"],
+      "emails": ["biliranppdo@yahoo.com"],
+      "address": "Capitol Compound, Brgy. Calumpang, Naval, Biliran",
+      "website": "https://biliran.gov.ph/provincial-offices/provincial-planning-and-development-office/",
+      "socialLinks": [
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/profile.php?id=100085722708018"
+        }
+      ],
+      "sourceIds": ["provincial-planning-and-development-office"],
+      "notes": []
+    },
+    {
+      "id": "treasurer-office",
+      "name": "Provincial Treasurer's Office",
+      "category": "provincial-office",
+      "phones": ["(053) 500-9573"],
+      "emails": [],
+      "address": "Ground Floor, Capitol Main Building, Capitol Compound, Brgy. Calumpang, Naval, Biliran",
+      "website": "https://biliran.gov.ph/provincial-offices/provincial-treasurers-office/",
+      "socialLinks": [],
+      "sourceIds": ["provincial-treasurers-office"],
+      "notes": [
+        "The displayed email contains ambiguous spaces inside the local part and was not added pending confirmation."
+      ]
+    },
+    {
+      "id": "provincial-hospital",
+      "name": "Biliran Provincial Hospital",
+      "category": "hospital",
+      "phones": ["(053) 500-9319"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "provincial-health-office",
+      "name": "Provincial Health Office",
+      "category": "health-office",
+      "phones": ["(053) 500-9918"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "pho-kumustahan",
+      "name": "Biliran PHO — Project KUMUSTAHAN",
+      "category": "health-program",
+      "phones": ["0927 602 2538"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "bileco",
+      "name": "BILECO",
+      "category": "utility",
+      "phones": ["0905 255 9119"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "pdrrmo",
+      "name": "Provincial Disaster Risk Reduction and Management Office",
+      "category": "emergency",
+      "phones": ["(053) 500-0091"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "bfp-biliran",
+      "name": "BFP Region VIII — Province of Biliran",
+      "category": "emergency",
+      "phones": ["(053) 500-8616", "0917 163 6020"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "police-biliran",
+      "name": "Biliran Police Provincial Office",
+      "category": "emergency",
+      "phones": ["0915 641 9144", "0947 147 3364"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "coast-guard-biliran",
+      "name": "Coast Guard Station Biliran",
+      "category": "emergency",
+      "phones": ["0975 189 3951", "0998 585 8072"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    },
+    {
+      "id": "hospital-emergency-room",
+      "name": "Biliran Provincial Hospital — Emergency Room",
+      "category": "emergency",
+      "phones": ["(053) 500-9096", "0915 849 6164"],
+      "emails": [],
+      "address": null,
+      "website": null,
+      "socialLinks": [],
+      "sourceIds": ["province-contacts"],
+      "notes": []
+    }
+  ],
+  "gaps": [
+    "Telephone numbers and email addresses were transcribed from official pages; no calls or test messages were sent.",
+    "The source lists BPH COH Office as (507) 5079134 and a placeholder @twitterhandle; both were excluded.",
+    "Addresses not separately verified are null. Municipal office contact details have not yet been collected."
+  ]
+}

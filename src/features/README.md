@@ -3,18 +3,20 @@
 These folders follow the public sections in [BetterSolano's main branch](https://github.com/BetterSolano/bettersolano/tree/main)
 and [website](https://bettersolano.org/), adapted for Better Biliran.
 
-`coming-soon` is the current home page. The other features are folder scaffolds; their routes,
-content, and integrations will be added as they are built. `.gitkeep` files let Git track the
-empty folders. Remove each placeholder when its folder gains an implementation.
+`home` is the current homepage. It uses public data for search, leadership, municipalities,
+financial summaries, and contacts. `government` provides the full officials and office directory.
+The other features remain folder scaffolds; their routes and integrations will be added as they
+are built. `coming-soon` is the previous holding screen.
+`.gitkeep` files let Git track empty folders; remove each when its folder gains an implementation.
 
 ## Feature map
 
 | Feature         | Scope                                                                 | Planned routes                                                        | Translation group |
 | --------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------- |
-| `coming-soon`   | Current building-in-progress page                                     | `/` (active)                                                          | `comingSoon`      |
-| `home`          | Future public homepage, featured information, local overview          | `/` (replaces coming-soon when ready)                                 | `home`            |
+| `coming-soon`   | Previous building-in-progress screen                                  | None                                                                  | `comingSoon`      |
+| `home`          | Public homepage, directory search, leadership, budget, and contacts   | `/` (active)                                                          | `home`            |
 | `services`      | Service directory, categories, requirements, fees, and office details | `/services`, `/services/category/[category]`, `/services/[slug]`      | `services`        |
-| `government`    | Government overview, officials, and offices                           | `/government`, `/government/officials`                                | `government`      |
+| `government`    | Government overview, officials, and offices                           | `/government` (active); `/government/officials` (planned)             | `government`      |
 | `statistics`    | Population and other published local statistics                       | `/statistics`                                                         | `statistics`      |
 | `legislative`   | Ordinances and resolutions                                            | `/legislative`, `/legislative/ordinances`, `/legislative/resolutions` | `legislative`     |
 | `transparency`  | Budgets, financial reports, and public projects                       | `/transparency`, `/transparency/budget`                               | `transparency`    |
@@ -38,8 +40,15 @@ features/<feature>/
 └── pages/        # Screens composed by Next.js route entry points
 ```
 
-The current holding screen is in `coming-soon/pages/coming-soon-page.tsx`. Its logo and
-footer are shared components, so they stay in `src/components/`.
+The homepage is in `home/pages/home-page.tsx`, with sections in `home/components/` and public
+data selection in `home/data/home-data.ts`. Header, footer, branding, and icons are shared in
+`src/components/`. Search and mobile navigation are the only Client Components; municipality
+cards use native disclosure elements. Search results link to official source websites.
+
+The government page uses `government/pages/government-page.tsx` and its own section components.
+Public source lookups and contact formatting shared by both features live in `src/lib/public-data.ts`.
+Feature types live in each feature's `types.ts`; shared component props live in their owning
+component folder's `types.ts`. Import types directly with `import type`.
 
 Use names such as `services-page.tsx`, `service-detail-page.tsx`, and `service-card.tsx`
 as those screens and components are implemented. Service categories share the directory
@@ -63,3 +72,11 @@ in `src/app/` when they are needed.
 
 Use verified Biliran sources when adding content. The Solano reference supplies the section
 structure; Biliran's officials, contacts, requirements, fees, and statistics need their own sources.
+
+The public data collection is in [`src/assets/data`](../assets/data/README.md), grouped into
+`services/`, `government/`, `transparency/`, and `legislative/`. Office contacts live in
+`government/departments/`; municipal mayors and vice mayors are in
+`government/municipal-officials.json`. The shared source catalogue stays in `data/sources.json`.
+Import JSON directly from its folder and read its coverage and date notes before displaying a
+record. The homepage displays selected records; the services folder remains a placeholder.
+Do not publish requirements, fees, or processing times until Biliran sources verify them.

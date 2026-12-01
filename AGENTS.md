@@ -15,10 +15,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Use TypeScript and the `@/*` alias for imports from `src/`.
 - Keep route entry points, layouts, and metadata in `src/app/`. Route pages compose screens from
   `src/features/<feature>/pages/`; keep feature-specific UI in its `components/` folder.
-- Follow `src/features/README.md` for feature scope and planned routes. Feature scaffolds do not
-  expose routes; the coming-soon screen remains the home page until a replacement is requested.
+- Follow `src/features/README.md` for feature scope and planned routes. The `home` feature serves
+  `/` and `government` serves `/government`; other feature scaffolds do not expose routes.
+- Put feature types in `src/features/<feature>/types.ts` and shared component props in the owning
+  component folder's `types.ts`. Use type-only imports for these definitions.
 - Put reusable UI in `src/components/` (for example, `branding/` and `layout/`) and global styles
   in `src/styles/`. Use direct imports from the owning file.
+- Use the shared `Card`, `CardBody`, and `CardFooter` for content cards, and `OfficialCard` for
+  leadership cards. Native link/disclosure cards use `card-surface`; card grids use `card-grid`.
 - Keep translation resources in `src/assets/locales/<locale>/translation.js` and i18next setup in
   `src/lib/i18n.ts`. Use `getTranslations()` in Server Components; English is the current locale.
 - Group translation keys by page or module (for example, `comingSoon` and `footer`). Keep each

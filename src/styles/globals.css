@@ -26,3 +26,128 @@ body {
   background: var(--brand-yellow);
   color: var(--brand-blue);
 }
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+button,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid #bd8300;
+  outline-offset: 4px;
+}
+
+@utility page-container {
+  width: min(100% - 3rem, 1160px);
+  margin-inline: auto;
+}
+
+@utility section-heading {
+  font-size: clamp(1.65rem, 2.4vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+@utility eyebrow {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: #52627c;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 1rem;
+  z-index: 100;
+  transform: translateY(-200%);
+  border-radius: 0.5rem;
+  background: var(--brand-yellow);
+  padding: 0.75rem 1rem;
+  color: var(--brand-blue);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.home-hero::before,
+.home-hero::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  width: 52rem;
+  height: 52rem;
+  right: -26rem;
+  top: -23rem;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 50%;
+}
+
+.home-hero::after {
+  right: -19rem;
+  top: -16rem;
+}
+
+/* Card patterns adapted from BetterSolano. See THIRD_PARTY_NOTICES.md. */
+@utility card-surface {
+  min-width: 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: white;
+  color: var(--brand-blue);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover,
+  &:focus-within {
+    border-color: var(--brand-blue);
+    box-shadow: 0 4px 16px rgb(1 33 104 / 8%);
+  }
+
+  &[data-tone="brand"] {
+    border-color: var(--brand-blue);
+    background: var(--brand-blue);
+    color: white;
+  }
+}
+
+@utility card-grid {
+  display: grid;
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+@utility card-title {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,10 +1,5 @@
 import Image from "next/image";
-
-type BrandLogoProps = {
-  className?: string;
-  sizes: string;
-  loading?: "eager" | "lazy";
-};
+import type { BrandLogoProps } from "@/components/branding/types";
 
 export function BrandLogo({ className = "", sizes, loading = "lazy" }: BrandLogoProps) {
   return (

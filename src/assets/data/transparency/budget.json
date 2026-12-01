@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "2026 General Fund annual budget, selected lines from the Q3 2026 SRE, and a catalogue of further financial disclosures.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "general-fund-budget-2026",
+      "kind": "annual-budget",
+      "fiscalYear": 2026,
+      "fund": "General Fund",
+      "currency": "PHP",
+      "title": "CY 2026 Budget of Expenditures and Sources of Financing",
+      "totalPlannedReceipts": 1371723935.0,
+      "totalPlannedExpenditure": 1371723935.0,
+      "financing": [
+        {
+          "label": "Local sources",
+          "amount": 146500000.0,
+          "sourceCell": "G31"
+        },
+        {
+          "label": "National Tax Allotment",
+          "amount": 1225223935.0,
+          "sourceCell": "G34"
+        }
+      ],
+      "expenditureBreakdown": [
+        {
+          "label": "Personal services",
+          "amount": 457253602.87,
+          "sourceCell": "G102"
+        },
+        {
+          "label": "Maintenance and other operating expenses",
+          "amount": 346344378.93,
+          "sourceCell": "G178"
+        },
+        {
+          "label": "Capital outlay",
+          "amount": 67985261.45,
+          "sourceCell": "G222"
+        },
+        {
+          "label": "Special purpose appropriations (SPA)",
+          "amount": 500140691.75,
+          "sourceCell": "G1345"
+        }
+      ],
+      "sourceIds": ["annual-budget-2026", "full-disclosure"],
+      "sourceLocation": {
+        "sheet": "Sheet1",
+        "receiptsCell": "G64",
+        "expenditureCell": "G1347",
+        "columnHeading": "Budget Year CY - 2026"
+      },
+      "notes": [
+        "These are budget-year plans, not actual spending. SEF is outside this General Fund budget.",
+        "Stored XLSX values were rounded to two decimal places. The four source expenditure groupings include SPA as a separate grouping; they are not a consolidated PS/MOOE/CO classification of all spending."
+      ]
+    },
+    {
+      "id": "receipts-expenditures-2026-q3",
+      "kind": "receipts-and-expenditures",
+      "fiscalYear": 2026,
+      "periodLabel": "Q3, 2026",
+      "periodBasis": "not-explicitly-stated",
+      "currency": "PHP",
+      "lines": [
+        {
+          "label": "LOCAL SOURCES",
+          "targetOrAppropriation": 150500000.0,
+          "reportedGeneralFund": 239756594.87,
+          "reportedSpecialEducationFund": 5022206.5,
+          "reportedCombined": 244778801.37,
+          "sourceRow": 6
+        },
+        {
+          "label": "EXTERNAL SOURCES",
+          "targetOrAppropriation": 1225223935.0,
+          "reportedGeneralFund": 918917953.0,
+          "reportedSpecialEducationFund": 105275.5,
+          "reportedCombined": 919023228.5,
+          "sourceRow": 16
+        },
+        {
+          "label": "National Tax Allotment",
+          "targetOrAppropriation": 1225223935.0,
+          "reportedGeneralFund": 918917953.0,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 918917953.0,
+          "sourceRow": 17
+        },
+        {
+          "label": "TOTAL CURRENT OPERATING INCOME",
+          "targetOrAppropriation": 1375723935.0,
+          "reportedGeneralFund": 1158674547.87,
+          "reportedSpecialEducationFund": 5127482.0,
+          "reportedCombined": 1163802029.87,
+          "sourceRow": 21
+        },
+        {
+          "label": "ADD: SUPPLEMENTAL BUDGET (UNAPPROPRIATED SURPLUS) FOR CURRENT OPERATING EXPENDITURES",
+          "targetOrAppropriation": 135613720.38,
+          "reportedGeneralFund": 0.0,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 0.0,
+          "sourceRow": 22
+        },
+        {
+          "label": "General Public Services",
+          "targetOrAppropriation": 513625092.6,
+          "reportedGeneralFund": 254737704.44,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 254737704.44,
+          "sourceRow": 25
+        },
+        {
+          "label": "Education, Culture & Sports/Manpower Development",
+          "targetOrAppropriation": 4100000.0,
+          "reportedGeneralFund": 0.0,
+          "reportedSpecialEducationFund": 6443612.15,
+          "reportedCombined": 6443612.15,
+          "sourceRow": 26
+        },
+        {
+          "label": "Health, Nutrition & Population Control",
+          "targetOrAppropriation": 437487287.18,
+          "reportedGeneralFund": 212482216.13,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 212482216.13,
+          "sourceRow": 27
+        },
+        {
+          "label": "Social Services and Social Welfare",
+          "targetOrAppropriation": 63615623.4,
+          "reportedGeneralFund": 25923028.96,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 25923028.96,
+          "sourceRow": 30
+        },
+        {
+          "label": "Economic Services",
+          "targetOrAppropriation": 144232714.84,
+          "reportedGeneralFund": 62273921.9,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 62273921.9,
+          "sourceRow": 31
+        },
+        {
+          "label": "Debt Service (FE) (Interest Expense & Other Charges)",
+          "targetOrAppropriation": 11555468.98,
+          "reportedGeneralFund": 68941.95,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 68941.95,
+          "sourceRow": 32
+        },
+        {
+          "label": "TOTAL CURRENT OPERATING EXPENDITURES",
+          "targetOrAppropriation": 1174616187.0,
+          "reportedGeneralFund": 555485813.38,
+          "reportedSpecialEducationFund": 6443612.15,
+          "reportedCombined": 561929425.53,
+          "sourceRow": 33
+        },
+        {
+          "label": "CAPITAL/INVESTMENT EXPENDITURES",
+          "targetOrAppropriation": 374542151.06,
+          "reportedGeneralFund": 230192864.06,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 230192864.06,
+          "sourceRow": 48
+        },
+        {
+          "label": "DEBT SERVICE (Principal Cost)",
+          "targetOrAppropriation": 22709481.01,
+          "reportedGeneralFund": 627629.91,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 627629.91,
+          "sourceRow": 52
+        },
+        {
+          "label": "OTHER NON-OPERATING EXPENDITURES",
+          "targetOrAppropriation": 0.0,
+          "reportedGeneralFund": 10049510.35,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 10049510.35,
+          "sourceRow": 55
+        },
+        {
+          "label": "TOTAL NON-OPERATING EXPENDITURES",
+          "targetOrAppropriation": 397251632.07,
+          "reportedGeneralFund": 240870004.32,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 240870004.32,
+          "sourceRow": 56
+        },
+        {
+          "label": "ADD: CASH BALANCE, BEGINNING",
+          "targetOrAppropriation": 787726425.74,
+          "reportedGeneralFund": 776847268.01,
+          "reportedSpecialEducationFund": 10879157.73,
+          "reportedCombined": 787726425.74,
+          "sourceRow": 58
+        },
+        {
+          "label": "Less: Payment of Prior Year/s Accounts Payable",
+          "targetOrAppropriation": 75720592.29,
+          "reportedGeneralFund": 75720592.29,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 75720592.29,
+          "sourceRow": 60
+        },
+        {
+          "label": "CONTINUING  APPROPRIATION",
+          "targetOrAppropriation": 77406131.99,
+          "reportedGeneralFund": 22206320.17,
+          "reportedSpecialEducationFund": 0.0,
+          "reportedCombined": 22206320.17,
+          "sourceRow": 61
+        },
+        {
+          "label": "FUND/CASH BALANCE, END",
+          "targetOrAppropriation": 614233546.37,
+          "reportedGeneralFund": 1041239085.72,
+          "reportedSpecialEducationFund": 9563027.58,
+          "reportedCombined": 1050802113.3,
+          "sourceRow": 63
+        }
+      ],
+      "sourceIds": ["sre-q3-2026", "full-disclosure"],
+      "sourceLocation": {
+        "sheetGid": "988820602",
+        "targetColumn": "E",
+        "generalFundColumn": "F",
+        "specialEducationFundColumn": "G",
+        "combinedColumn": "H"
+      },
+      "notes": [
+        "Keep targets and reported figures separate. This is the province-published SRE, not a COA audit opinion.",
+        "The source labels the period Q3, 2026. Do not sum this with other quarterly reports unless their cumulative/quarter-only basis has been confirmed.",
+        "Current operating expenditure and non-operating expenditure are separate. Prior-year accounts payable and continuing appropriations are also separate rows; no all-in spending total was inferred."
+      ]
+    }
+  ],
+  "gaps": [
+    "Appropriation ordinance number and subsequent supplemental budget totals were not established.",
+    "Full-year 2026 actual expenditure is not yet available in this collection.",
+    "COA audit findings were not extracted because the report page rejected direct access."
+  ],
+  "documents": [
+    {
+      "id": "disclosure-11ezRqHu9duB6_k9NDUtMc_W_t8eUcHQf",
+      "title": "Q1 Statement of Cash Flows 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/11ezRqHu9duB6_k9NDUtMc_W_t8eUcHQf/edit?usp=drive_link&ouid=115577193780966098951&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-16drqqjVH-kHOCXO-TaFZYnvUnuKcfE2X",
+      "title": "Q2 Statement of Cash Flows 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/16drqqjVH-kHOCXO-TaFZYnvUnuKcfE2X/edit?usp=sharing&ouid=101040621446973631099&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1_lcZT4n7qpW3ASgBf4ESIe5w2x1HQ_hO",
+      "title": "Q3 Statement of Cash Flows 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1_lcZT4n7qpW3ASgBf4ESIe5w2x1HQ_hO/edit?usp=sharing&ouid=101040621446973631099&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1xkcqA7xZNVGz_HXNfHsoYVrpz4BVSw8Q",
+      "title": "Q1 Special Education Fund 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1xkcqA7xZNVGz_HXNfHsoYVrpz4BVSw8Q/edit?usp=drive_link&ouid=115577193780966098951&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1hdbLkGGHV-Qh21I-99uCr1vlWQrysOgL",
+      "title": "Q2 Special Education Fund 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1hdbLkGGHV-Qh21I-99uCr1vlWQrysOgL/edit?usp=drive_link&ouid=101040621446973631099&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1jNfXQJSZa1-jCtrBeqQdLO0kt2HDaBtp",
+      "title": "Q3 Special Education Fund 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1jNfXQJSZa1-jCtrBeqQdLO0kt2HDaBtp/edit?usp=sharing&ouid=101040621446973631099&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1PeMUc8tR1RDFpSfeD_dk0LEGR5x2S-YN",
+      "title": "Q1 20% of the IRA Utilization Plan 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1PeMUc8tR1RDFpSfeD_dk0LEGR5x2S-YN/edit?usp=drive_link&ouid=115577193780966098951&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1kf4npEIt48X97xPX2g40n5cSO3nyVJcW",
+      "title": "Q2 20% of the IRA Utilization Plan 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1kf4npEIt48X97xPX2g40n5cSO3nyVJcW/edit?gid=56425172#gid=56425172",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-16HQWGAuA49nN0-1Hg1vayzevDyFGZVYE",
+      "title": "Q3 20% of the IRA Utilization Plan 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/16HQWGAuA49nN0-1Hg1vayzevDyFGZVYE/edit?gid=1313805090#gid=1313805090",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1cV8TmRh3UHPFtTtipmKaPEf9TjaAo511",
+      "title": "Q1 Local DRRM Fund Utilization 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1cV8TmRh3UHPFtTtipmKaPEf9TjaAo511/edit?usp=drive_link&ouid=115577193780966098951&rtpof=true&sd=true",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1swsMmH8D-Pyw2xB-J4H-eFDyojxt_SMO",
+      "title": "Q2 Local DRRM Fund Utilization 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1swsMmH8D-Pyw2xB-J4H-eFDyojxt_SMO/edit?gid=1459900008#gid=1459900008",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-13UZfKk_NyvJy2rTRHTchtL2nv0kvmzPR",
+      "title": "Q3 Local DRRM Fund Utilization 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/13UZfKk_NyvJy2rTRHTchtL2nv0kvmzPR/edit?gid=903346236#gid=903346236",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1xbLUPRXH1jVhdQrylCr4DSogNig82guI",
+      "title": "Q1 Statement of Receipts and Expenditures 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1xbLUPRXH1jVhdQrylCr4DSogNig82guI/edit?gid=1890625024#gid=1890625024",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1qV5E7iytputdb2LkCBjVLXm2wFVwIsY8",
+      "title": "Q2 Statement of Receipts and Expenditures 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1qV5E7iytputdb2LkCBjVLXm2wFVwIsY8/edit?gid=1416963017#gid=1416963017",
+      "contentReviewed": false,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1iN5mQpZJf0WBLR09C0UFbVM5eHwybgq5",
+      "title": "Q3 Statement of Receipts and Expenditures 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1iN5mQpZJf0WBLR09C0UFbVM5eHwybgq5/edit?rtpof=true&gid=988820602#gid=988820602",
+      "contentReviewed": true,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "disclosure-1irXUfR7WA1fC32dW1BE-H4qecwA7ivzK",
+      "title": "Annual Budget 2026",
+      "fiscalYear": 2026,
+      "url": "https://docs.google.com/spreadsheets/d/1irXUfR7WA1fC32dW1BE-H4qecwA7ivzK/edit?usp=drive_link&ouid=115577193780966098951&rtpof=true&sd=true",
+      "contentReviewed": true,
+      "sourceIds": ["full-disclosure"]
+    },
+    {
+      "id": "coa-sef-2024",
+      "title": "Biliran Compliance Audit Report 2024 — Special Education Fund",
+      "fiscalYear": 2024,
+      "url": "https://www.coa.gov.ph/wpfd_file/biliran-compliance-audit-report-2024/",
+      "contentReviewed": false,
+      "sourceIds": ["coa-sef-index"],
+      "notes": [
+        "Official indexed description located; direct retrieval returned HTTP 403. No audit findings or figures were extracted."
+      ]
+    },
+    {
+      "id": "dbm-besf-f12-2026",
+      "title": "BESF 2026, Table F.12 — Statement of Receipts and Expenditures, by Province",
+      "fiscalYear": 2026,
+      "url": "https://www.dbm.gov.ph/wp-content/uploads/BESF/BESF2026/F12.pdf",
+      "contentReviewed": false,
+      "sourceIds": ["dbm-besf-f12"],
+      "notes": [
+        "Document title checked. Biliran row figures were not transcribed. This national statistical table is separate from the provincial annual budget."
+      ]
+    }
+  ]
+}

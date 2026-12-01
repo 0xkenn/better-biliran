@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Selected provincial ordinances from series 2025 with approvals in December 2025 and January 2026.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "ordinance-2025-25",
+      "number": "25",
+      "seriesYear": 2025,
+      "title": "Restrictions on disposable plastic bags and food containers",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2025-11-13",
+      "governorApprovalDate": "2025-12-15",
+      "archiveDate": "2025-12-15",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665352_1776665350073_ProvOrd%20No%2025%20S%202025.pdf.gz",
+      "sourceRecordId": "69e5c30911277cc3439edfe3",
+      "sourceIds": ["ordinance-2025-25", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "ordinance-2025-26",
+      "number": "26",
+      "seriesYear": 2025,
+      "title": "Provincial Government of Biliran Medical Scholarship Program",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2025-11-13",
+      "governorApprovalDate": "2025-12-15",
+      "archiveDate": "2025-12-15",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665492_1776665488737_ProvOrd%20No%2026%20S%202025.pdf.gz",
+      "sourceRecordId": "69e5c39411277cc3439edff5",
+      "sourceIds": ["ordinance-2025-26", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "ordinance-2025-27",
+      "number": "27",
+      "seriesYear": 2025,
+      "title": "Local implementation of the Philippine Plan of Action for Nutrition",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2025-11-20",
+      "governorApprovalDate": "2025-12-15",
+      "archiveDate": "2025-12-15",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665697_1776665694943_ProvOrd%20No%2027%20s%202025.pdf.gz",
+      "sourceRecordId": "69e5c46211277cc3439ee007",
+      "sourceIds": ["ordinance-2025-27", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "ordinance-2025-28",
+      "number": "28",
+      "seriesYear": 2025,
+      "title": "Local adoption of RA 11148: maternal and child health in the first 1,000 days",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2025-11-20",
+      "governorApprovalDate": "2025-12-15",
+      "archiveDate": "2025-12-15",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776665880_1776665877333_ProvOrd%20No%2028%20S%202025.pdf.gz",
+      "sourceRecordId": "69e5c51811277cc3439ee019",
+      "sourceIds": ["ordinance-2025-28", "sp-archive"],
+      "notes": [
+        "The title page identifies Ordinance 28; the final-page continuation heading incorrectly says Ordinance 26. Confirm against a certified copy before relying on the full text."
+      ]
+    },
+    {
+      "id": "ordinance-2025-29",
+      "number": "29",
+      "seriesYear": 2025,
+      "title": "Establishment and operation of a province-wide health system",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2025-11-27",
+      "governorApprovalDate": "2026-01-09",
+      "archiveDate": "2026-01-09",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776667434_1776667429583_ProvOrd%20No%2029%20S%202025.pdf.gz",
+      "sourceRecordId": "69e5cb2a11277cc3439ee0d2",
+      "sourceIds": ["ordinance-2025-29", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "ordinance-2025-30",
+      "number": "30",
+      "seriesYear": 2025,
+      "title": "Restrictions on tobacco, electronic nicotine products and related advertising",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2025-12-04",
+      "governorApprovalDate": "2026-01-14",
+      "archiveDate": "2026-01-14",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-04-20/1776667972_1776667967309_ProvOrd%20No%2030%20S%202025.pdf.gz",
+      "sourceRecordId": "69e5cd4511277cc3439ee0e4",
+      "sourceIds": ["ordinance-2025-30", "sp-archive"],
+      "notes": []
+    }
+  ],
+  "gaps": [
+    "This is a selected catalogue, not all ordinances or a statement of current legal effect.",
+    "2026 legislative news mentions additional measures, but no document number was inferred from a news headline.",
+    "Session dates come from the PDF minutes; archive dates match later governor approvals in this selection. Effective dates and subsequent amendments were not established."
+  ]
+}

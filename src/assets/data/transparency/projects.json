@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Selected national-agency and provincial infrastructure projects and social programs in Biliran.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "classroom-construction-2026",
+      "title": "2026 classroom construction program",
+      "category": "infrastructure",
+      "location": "Province of Biliran",
+      "implementingOrganizations": ["Provincial Government of Biliran", "Department of Education"],
+      "reportedStatus": "ongoing",
+      "statusAsOf": "2026-08-04",
+      "description": "A program covering 65 school building projects. Implementation began in early July 2026; most were expected by year-end, with larger buildings possibly extending into early 2027.",
+      "funding": {
+        "amount": 217510000,
+        "currency": "PHP",
+        "basis": "reported-program-allocation",
+        "precision": "rounded-as-published",
+        "source": "Combined national and provincial allocations"
+      },
+      "sourceIds": ["school-buildings-2026"],
+      "notes": [
+        "The published allocation covers the program, not a single building. The expected completion window is not evidence of completion."
+      ]
+    },
+    {
+      "id": "kasabangan-road-rehabilitation",
+      "title": "Kasabangan farm-to-market road rehabilitation",
+      "category": "infrastructure",
+      "location": "Sitio Kasabangan, Brgy. Balaquid, Cabucgayan, Biliran",
+      "implementingOrganizations": ["Department of Agrarian Reform"],
+      "reportedStatus": "completed",
+      "statusAsOf": "2026-11-17",
+      "description": "Repair and widening of an existing farm-to-market road. DAR reports 684 residents benefiting, including 475 agrarian reform beneficiaries.",
+      "funding": {
+        "amount": 19800000,
+        "currency": "PHP",
+        "basis": "reported-project-allocation",
+        "precision": "rounded-as-published",
+        "source": "Agrarian Reform Fund"
+      },
+      "sourceIds": ["kasabangan-road-2026"],
+      "notes": [
+        "Completion is reported by PIA; no engineering completion certificate was examined."
+      ]
+    },
+    {
+      "id": "ungali-anas-access-road",
+      "title": "Sitio Anas access road",
+      "category": "infrastructure",
+      "location": "Sitio Anas, Brgy. Ungali, Kawayan, Biliran",
+      "implementingOrganizations": ["DPWH Biliran District Engineering Office"],
+      "reportedStatus": "completed",
+      "statusAsOf": "2026-06-24",
+      "description": "A completed access road connecting the community to the national highway, improving transport of farm produce and access to services.",
+      "funding": null,
+      "sourceIds": ["ungali-road-2026"],
+      "notes": ["No amount or contract identifier was stated in the reviewed article."]
+    },
+    {
+      "id": "biliran-bridge-rehabilitation",
+      "title": "Biliran Bridge rehabilitation",
+      "category": "infrastructure",
+      "location": "Biliran–Leyte crossing",
+      "implementingOrganizations": ["DPWH Biliran District Engineering Office"],
+      "reportedStatus": "ongoing",
+      "statusAsOf": "2026-06-23",
+      "description": "Steel repairs were reported substantially complete; expansion-joint replacement and repainting were in the final rehabilitation stage.",
+      "funding": null,
+      "sourceIds": ["biliran-bridge-2026"],
+      "notes": ["The June report does not establish completion as of the collection date."]
+    },
+    {
+      "id": "biliran-bridge-retrofitting-proposal",
+      "title": "Proposed Biliran Bridge retrofitting",
+      "category": "infrastructure",
+      "location": "Biliran–Leyte crossing",
+      "implementingOrganizations": ["Department of Public Works and Highways"],
+      "reportedStatus": "proposed",
+      "statusAsOf": "2026-06-23",
+      "description": "Proposed structural supports and steel reinforcement for the existing bridge.",
+      "funding": {
+        "amount": 266000000,
+        "currency": "PHP",
+        "basis": "proposal-estimate",
+        "precision": "rounded-as-published",
+        "source": null
+      },
+      "sourceIds": ["biliran-bridge-2026"],
+      "notes": [
+        "This estimate is separate from the ongoing rehabilitation and is not a confirmed appropriation or contract."
+      ]
+    },
+    {
+      "id": "biliran-parallel-bridge-proposal",
+      "title": "Proposed parallel Biliran bridge",
+      "category": "infrastructure",
+      "location": "Biliran–Leyte crossing",
+      "implementingOrganizations": ["Department of Public Works and Highways"],
+      "reportedStatus": "feasibility-stage",
+      "statusAsOf": "2026-06-23",
+      "description": "A proposed parallel bridge was undergoing feasibility and pre-engineering work.",
+      "funding": {
+        "amount": 1720000000,
+        "currency": "PHP",
+        "basis": "proposal-estimate",
+        "precision": "rounded-as-published",
+        "source": null
+      },
+      "sourceIds": ["biliran-bridge-2026"],
+      "notes": ["No construction start or committed funding was established."]
+    },
+    {
+      "id": "safe-biliran",
+      "title": "Project SAFE Biliran — Stray Dogs No More",
+      "category": "social-program",
+      "location": "Province of Biliran",
+      "implementingOrganizations": [
+        "Provincial Government of Biliran",
+        "Provincial Veterinary Office"
+      ],
+      "reportedStatus": "scheduled",
+      "statusAsOf": "2026-11-05",
+      "description": "Barangay visits planned for November–December 2026 for animal welfare, responsible pet ownership and sterilization.",
+      "funding": null,
+      "sourceIds": ["safe-biliran-2026"],
+      "notes": [
+        "Individual barangay schedules are in announcement images and were not transcribed."
+      ]
+    },
+    {
+      "id": "tabang-sa-edukasyon",
+      "title": "Tabang sa Edukasyon — High School Assistance",
+      "category": "social-program",
+      "location": "Province of Biliran",
+      "implementingOrganizations": [
+        "Provincial Government of Biliran",
+        "Department of Social Welfare and Development",
+        "Provincial Social Welfare and Development Office"
+      ],
+      "reportedStatus": "ongoing",
+      "statusAsOf": "2026-10-21",
+      "description": "The province reported education assistance distributed to about 600 parents and guardians of students at Limpiado High School and Lucsoon National High School, with further schools planned.",
+      "funding": null,
+      "sourceIds": ["education-assistance-2026"],
+      "notes": [
+        "The reported beneficiary count is approximate. No total program budget was inferred by multiplication."
+      ],
+      "assistancePerBeneficiary": {
+        "amount": 3000,
+        "currency": "PHP"
+      }
+    },
+    {
+      "id": "water-for-every-biliranon",
+      "title": "Water for Every Biliranon",
+      "category": "disaster-preparedness",
+      "location": "Province of Biliran",
+      "implementingOrganizations": ["Provincial Government of Biliran"],
+      "reportedStatus": "announced",
+      "statusAsOf": "2026-10-20",
+      "description": "Planned purchase of rainwater tanks and an additional water truck; a desalination truck was requested from the Office of Civil Defense.",
+      "funding": null,
+      "sourceIds": ["water-program-2026"],
+      "notes": ["The announcement does not establish procurement awards or delivery."]
+    },
+    {
+      "id": "head-neck-surgical-caravan-2026",
+      "title": "Head and Neck Surgical Caravan",
+      "category": "social-program",
+      "location": "Biliran Provincial Hospital, Naval, Biliran",
+      "implementingOrganizations": [
+        "Provincial Government of Biliran",
+        "Biliran Provincial Hospital"
+      ],
+      "reportedStatus": "scheduled",
+      "statusAsOf": "2026-10-22",
+      "description": "The hospital announced screening on November 23–24 and surgery on November 25–27, 2026, for eligible patients.",
+      "funding": null,
+      "sourceIds": ["surgical-caravan-2026"],
+      "notes": [
+        "The scheduled dates have passed, but no completion report was verified. This record must not be presented as an upcoming event."
+      ],
+      "scheduledStartDate": "2026-11-23",
+      "scheduledEndDate": "2026-11-27"
+    }
+  ],
+  "gaps": [
+    "Status is what the cited source reported on statusAsOf, not a live status feed.",
+    "Contract identifiers, contractors, actual disbursements and completion certificates were not established for these records.",
+    "Projects funded by national agencies are identified separately from provincial allocations; do not add proposal estimates to the provincial budget."
+  ]
+}

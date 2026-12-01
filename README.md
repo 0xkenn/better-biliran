@@ -4,6 +4,7 @@ A BetterLGU project for public information and local government services in Bili
 
 ![Version](https://img.shields.io/badge/version-0.1.0-green)
 ![Status](https://img.shields.io/badge/status-in_development-orange)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -14,8 +15,12 @@ We're building Better Biliran to help residents find the information they need b
 government office. The first release will focus on a service directory with requirements, fees,
 processing times, and office contact details.
 
-The project is in early development. The application setup is ready; the directory and public pages
-are still to be built.
+The homepage includes a searchable public information directory, provincial leadership, municipal
+mayors and vice mayors, budget information, and office contacts. Service guides are still being
+researched; requirements, fees, and processing times will be published once verified.
+
+The `/government` page lists provincial leadership, board members, department heads, and municipal
+officials. Source links and record notes are included throughout the directory.
 
 ## Technology Stack
 
@@ -47,7 +52,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 `nvm use` selects the Node.js version in `.nvmrc`. If you don't use nvm, use Node.js 24 with your
 preferred version manager.
 
-Edit `src/features/coming-soon/pages/coming-soon-page.tsx` to change the holding page.
+Edit `src/features/home/pages/home-page.tsx` to change the homepage.
 `src/app/page.tsx` connects it to the home route. The browser updates as you save changes.
 
 ## Development Commands
@@ -83,6 +88,7 @@ better-biliran/
 │   │   ├── layout.tsx      # Root layout, fonts, and viewport settings
 │   │   └── page.tsx        # Home route and page metadata
 │   ├── assets/
+│   │   ├── data/           # Sourced government, transparency, and legislative JSON
 │   │   └── locales/
 │   │       └── en/
 │   │           └── translation.js  # English i18next resources
@@ -90,6 +96,7 @@ better-biliran/
 │   │   ├── branding/
 │   │   │   └── brand-logo.tsx
 │   │   └── layout/
+│   │       ├── site-header.tsx
 │   │       └── site-footer.tsx
 │   ├── features/           # Screens and code grouped by feature
 │   │   ├── accessibility/
@@ -123,11 +130,14 @@ better-biliran/
 
 Each planned feature has `pages/` and `components/` folders. See the
 [feature guide](src/features/README.md) for their scope, planned routes, and translation groups.
-The public homepage currently uses the coming-soon feature.
+The public homepage uses the `home` feature. The previous `coming-soon` screen remains available
+in the codebase but is not routed.
 
 Keep each feature's screens in `src/features/<feature>/pages/` and its local UI in `components/`.
 Move UI into `src/components/` when it can be shared across features. Routes in `src/app/`
 compose those screens; global styles live in `src/styles/`. The `@/*` import alias points to `src/`.
+Keep feature types in `src/features/<feature>/types.ts` and shared component props in the owning
+component folder's `types.ts`.
 
 Add folders for hooks, data access, and utilities as they become necessary. Avoid a top-level
 `src/pages/` folder: Next.js reserves that name for its Pages Router, while this project uses App Router.
@@ -135,7 +145,7 @@ Add folders for hooks, data access, and utilities as they become necessary. Avoi
 Page text and metadata use i18next. Edit `src/assets/locales/en/translation.js` for English copy;
 `src/lib/i18n.ts` loads those resources and provides `getTranslations()` to Server Components.
 Translation keys are checked by TypeScript. English is the only configured language for now.
-Group strings by page or module, such as `comingSoon` and `footer`. Each page owns its title,
+Group strings by page or module, such as `home`, `navigation`, and `footer`. Each page owns its title,
 description, and content strings; its route exports the corresponding metadata.
 
 ## Contributing
@@ -145,3 +155,14 @@ date you checked it so others can verify the details.
 
 For code changes, enable the commit hook with `pnpm hooks:install`. Run `pnpm build` when changing
 application code, dependencies, or build configuration. Describe what changed and how you checked it.
+
+## License
+
+The project source code is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Better Biliran contributors.
+
+[Bootstrap Icons](src/assets/icons/README.md) retains its own MIT copyright notice.
+Adapted BetterSolano card styles retain their notice in [third-party notices](THIRD_PARTY_NOTICES.md).
+Public records retain their source references; the project license does not replace the original
+terms for linked government documents or third-party assets.

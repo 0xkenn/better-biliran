@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "Selected provincial resolutions from July 2026 sessions, signed in August 2026.",
+    "complete": false
+  },
+  "records": [
+    {
+      "id": "resolution-2026-356",
+      "number": "356",
+      "seriesYear": 2026,
+      "title": "Prosthesis assistance program and agreement with Instalimb Solutions Philippines",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2026-07-09",
+      "governorApprovalDate": "2026-08-12",
+      "archiveDate": "2026-08-12",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-08-26/1787706317_1787706315647_ResNo%20356%20S%202026.pdf.gz",
+      "sourceRecordId": "6a8e3bce1969ea4a19e7043a",
+      "sourceIds": ["resolution-2026-356", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "resolution-2026-358",
+      "number": "358",
+      "seriesYear": 2026,
+      "title": "Adoption of the Bahay Pag-asa Biliran child protection policy",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2026-07-09",
+      "governorApprovalDate": "2026-08-12",
+      "archiveDate": "2026-08-12",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788229813_1788229810590_ResNo%20358%20S%202026.pdf.gz",
+      "sourceRecordId": "6a9638b51969ea4a19e8c1d2",
+      "sourceIds": ["resolution-2026-358", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "resolution-2026-361",
+      "number": "361",
+      "seriesYear": 2026,
+      "title": "Request for legislation establishing a family court in Biliran",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2026-07-09",
+      "governorApprovalDate": "2026-08-12",
+      "archiveDate": "2026-08-12",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788229991_1788229989022_ResNo%20361%20S%202026.pdf.gz",
+      "sourceRecordId": "6a9639671969ea4a19e8c1ff",
+      "sourceIds": ["resolution-2026-361", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "resolution-2026-363",
+      "number": "363",
+      "seriesYear": 2026,
+      "title": "Request for appointment of a regular Register of Deeds for Biliran",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2026-07-09",
+      "governorApprovalDate": "2026-08-12",
+      "archiveDate": "2026-08-12",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788230114_1788230112437_ResNo%20363%20S%202026.pdf.gz",
+      "sourceRecordId": "6a9639e21969ea4a19e8c21d",
+      "sourceIds": ["resolution-2026-363", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "resolution-2026-374",
+      "number": "374",
+      "seriesYear": 2026,
+      "title": "Hospital agreements with HQA Biolab and Rolea’s Diagnostic Laboratory",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2026-07-23",
+      "governorApprovalDate": "2026-08-12",
+      "archiveDate": "2026-08-12",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788230937_1788230935107_ResNo%20374%20S%202026.pdf.gz",
+      "sourceRecordId": "6a963d191969ea4a19e8c2a4",
+      "sourceIds": ["resolution-2026-374", "sp-archive"],
+      "notes": []
+    },
+    {
+      "id": "resolution-2026-375",
+      "number": "375",
+      "seriesYear": 2026,
+      "title": "Support for a proposed DOST provincial office building",
+      "titleType": "editorial-short-title",
+      "issuingBody": "Sangguniang Panlalawigan of Biliran",
+      "sessionDate": "2026-07-23",
+      "governorApprovalDate": "2026-08-12",
+      "archiveDate": "2026-08-12",
+      "effectiveDate": null,
+      "status": "approved-as-published",
+      "documentUrl": "https://bp-sangguniangpanlalawigan.com/uploads/2026-09-01/1788230985_1788230982628_ResNo%20375%20S%202026.pdf.gz",
+      "sourceRecordId": "6a963d491969ea4a19e8c2b3",
+      "sourceIds": ["resolution-2026-375", "sp-archive"],
+      "notes": []
+    }
+  ],
+  "gaps": [
+    "This is a selected catalogue, not the complete 2026 legislative register.",
+    "A resolution requesting a project, appointment or court does not establish that it was funded, implemented or created."
+  ]
+}
