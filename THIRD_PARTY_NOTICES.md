@@ -34,3 +34,11 @@ SOFTWARE.
 ## Bootstrap Icons
 
 The bundled icons retain the [Bootstrap Icons MIT notice](src/assets/icons/LICENSE.bootstrap-icons.txt).
+
+## Map and weather
+
+Leaflet 1.9.4 is distributed under the BSD-2-Clause license; its notice is included in the installed
+package's `LICENSE` file. Map tiles are provided by OpenStreetMap with visible contributor attribution
+and link to [OpenStreetMap copyright and licensing](https://www.openstreetmap.org/copyright).
+Weather data is provided by [Open-Meteo](https://open-meteo.com/) under CC BY 4.0, with visible
+attribution in the forecast card. The free API's non-commercial usage limits apply.

@@ -12,6 +12,28 @@
   },
   "records": [
     {
+      "id": "psa-biliran-quickstat-feb-2026",
+      "title": "Biliran Quickstat, February 2026",
+      "publisher": "Philippine Statistics Authority, Biliran Provincial Statistical Office",
+      "url": "https://rsso08.psa.gov.ph/system/files/publication/Biliran-Quickstat-2026_February.pdf",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "February 2026 issue; reference periods vary by table. Population, provincial output, family income and livestock: page 2; poverty: page 1. Monetary source units are thousands of pesos."
+      ]
+    },
+    {
+      "id": "psa-households-2024",
+      "title": "2024 POPCEN: population and households, Eastern Visayas",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__1A__PO_2024/0081A6DTPH7.px/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Reference date: July 1, 2024. Biliran province row: total population 184095; household population 183674; households 44802. Provincial row verified in the indexed OpenSTAT table; direct table view redirects to the variable selector."
+      ]
+    },
+    {
       "id": "province-contacts",
       "title": "Provincial contact directory and emergency hotlines",
       "publisher": "Provincial Government of Biliran",
@@ -458,6 +480,141 @@
       "notes": [
         "The institute reports its January 26, 2026 municipal visit and names Mayor Rodolfo J. Espina, Sr. and Vice Mayor Jake S. Espina."
       ]
+    },
+    {
+      "id": "psa-psgc-almeria",
+      "title": "PSGC: Municipality of Almeria",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807801000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "psa-psgc-biliran",
+      "title": "PSGC: Municipality of Biliran",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807802000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "psa-psgc-cabucgayan",
+      "title": "PSGC: Municipality of Cabucgayan",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807803000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "psa-psgc-caibiran",
+      "title": "PSGC: Municipality of Caibiran",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807804000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "psa-psgc-culaba",
+      "title": "PSGC: Municipality of Culaba",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807805000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "psa-psgc-kawayan",
+      "title": "PSGC: Municipality of Kawayan",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807806000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "psa-psgc-maripipi",
+      "title": "PSGC: Municipality of Maripipi",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807807000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "psa-psgc-naval",
+      "title": "PSGC: Municipality of Naval",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://psa.gov.ph/classification/psgc/barangays/0807808000",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Population: 2024 POPCEN. Barangay count: 31 July 2025, as stated on the source page."
+      ]
+    },
+    {
+      "id": "deped-biliran",
+      "title": "Schools Division of Biliran",
+      "publisher": "Department of Education, Schools Division of Biliran",
+      "url": "https://depedbiliran.org/",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01",
+      "notes": [
+        "Division contact and information site; not used as evidence for municipality-level school counts."
+      ]
+    },
+    {
+      "id": "deped-nid-biliran",
+      "title": "National Inventory Dashboard: Biliran schools",
+      "url": "https://nid.deped.gov.ph/public-dashboard/region/Region%20VIII/division/Biliran",
+      "notes": [
+        "All three pages retrieved; 143 unique school IDs reconcile with the displayed total. Only school names and IDs used; project submission statuses are not school availability measures.",
+        "Dashboard last-updated label is refreshed by JavaScript using the current clock."
+      ],
+      "publisher": "Department of Education",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "deped-mooe-2025",
+      "title": "DM 073, s. 2025: additional school MOOE allocation tables",
+      "url": "https://www.deped.gov.ph/wp-content/uploads/DM_s2025_073r.pdf",
+      "notes": [
+        "Used only to match school IDs to municipality locations, not to estimate school counts. 108 matching Biliran NID school IDs."
+      ],
+      "sha256": "13d0f204772483d253343c6588e18693308b20136ad14dfb4755f7c2ea75e4db",
+      "publisher": "Department of Education",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "deped-masterlist-2020-2021",
+      "title": "SY 2020-2021 Masterlist of Schools (address only)",
+      "url": "https://www.deped.gov.ph/wp-content/uploads/2021/06/SY-2020-2021-Masterlist-of-Schools-Address-only-1-1.pdf",
+      "notes": [
+        "PDF pages 311-313 used for 35 municipality locations not covered in the FY 2025 allocation table. Older location evidence is retained explicitly. Counts and displayed school names come from the retrieved NID list."
+      ],
+      "sha256": "461a96d3fa2bca1f046ac4fb5c5ea1b7430e2f190c7253fe54f64dfdf87547d5",
+      "publisher": "Department of Education",
+      "publishedAt": null,
+      "checkedAt": "2026-12-01"
     }
   ],
   "gaps": [

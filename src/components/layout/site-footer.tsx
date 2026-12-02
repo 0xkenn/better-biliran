@@ -25,7 +25,8 @@ export async function SiteFooter() {
           <ul className="mt-4 space-y-1 text-sm text-slate-500">
             {[
               { href: "/government", label: t("navigation.government") },
-              { href: "/government#municipalities", label: t("navigation.municipalities") },
+              { href: "/statistics", label: t("navigation.statistics") },
+              { href: "/municipalities", label: t("navigation.municipalities") },
               { href: "/#transparency", label: t("navigation.transparency") },
               { href: "/#contact", label: t("navigation.contact") },
             ].map((link) => (

@@ -1,0 +1,2313 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": {
+    "name": "Province of Biliran",
+    "level": "province",
+    "countryCode": "PH"
+  },
+  "checkedAt": "2026-12-01",
+  "coverage": {
+    "scope": "143 unique school IDs listed across all three pages of the public DepEd National Inventory Dashboard for Biliran. Municipality locations joined by school ID against official DepEd tables. This is dashboard coverage, not a complete census of schools or proof of current admissions.",
+    "complete": false,
+    "dashboardListingComplete": true,
+    "dashboardTotal": 143,
+    "municipalityAssignmentsComplete": true,
+    "schoolLevelReferenceYear": "2020-2021"
+  },
+  "records": [
+    {
+      "id": "120758",
+      "name": "Almeria CS",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Almeria CS",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120759",
+      "name": "Barubuhan ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Barubuhan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120760",
+      "name": "Caucab ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Caucab ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120761",
+      "name": "Iyosan ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Iyosan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120762",
+      "name": "Jamorawon ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Jamorawon ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120763",
+      "name": "Lo-ok ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Lo-ok ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120764",
+      "name": "Matanggo Elementary School",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Matanggo Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120765",
+      "name": "Palayan ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Palayan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120766",
+      "name": "Pili ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Pili ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120767",
+      "name": "Pulang Bato ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Pulang Bato ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120768",
+      "name": "Salangi Elementary School",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Salangi Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120769",
+      "name": "Sampao ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Sampao ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120770",
+      "name": "TABUNAN ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "TABUNAN ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120771",
+      "name": "Talahid Elementary school",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Talahid Elementary school",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120772",
+      "name": "Tamarindo ES",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Tamarindo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120773",
+      "name": "Bato ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Bato ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120774",
+      "name": "Biliran Central School",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Biliran Central School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120775",
+      "name": "Burabod ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Burabod ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120776",
+      "name": "Busali ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Busali ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120777",
+      "name": "Canila ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Canila ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120778",
+      "name": "Core Shelter ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Core Shelter ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120779",
+      "name": "FELIMON NIERRAS MEMORIAL ELEMENTARY SCHOOL",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "FELIMON NIERRAS MEMORIAL ELEMENTARY SCHOOL",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120780",
+      "name": "Hugpa ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Hugpa ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120781",
+      "name": "Julita ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Julita ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120782",
+      "name": "Pinangomhan ES",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Pinangomhan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120783",
+      "name": "Sangalang Elementary School",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Sangalang Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120784",
+      "name": "Villa Enage Elemenetary School",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Villa Enage Elemenetary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120785",
+      "name": "Balaquid ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Balaquid ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120786",
+      "name": "Bunga ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 67,
+      "locationSourceName": "Bunga ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120787",
+      "name": "Caanibongan ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Caanibongan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120788",
+      "name": "Cabucgayan Central School",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Cabucgayan Central School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120789",
+      "name": "Capayas Elementary School",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Capayas Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120790",
+      "name": "Casiawan ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Casiawan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120791",
+      "name": "J.D. Garcia ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "J.D. Garcia ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120792",
+      "name": "LANGGAO ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "LANGGAO ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120793",
+      "name": "Looc ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Looc ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120794",
+      "name": "Pawikan ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Pawikan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120795",
+      "name": "Salawad Elementary School",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Salawad Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120796",
+      "name": "Talibong ES",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Talibong ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120797",
+      "name": "Alegria ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Alegria ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120798",
+      "name": "Asug ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Asug ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120799",
+      "name": "Bariis ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Bariis ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120800",
+      "name": "Binohangan ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Binohangan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120801",
+      "name": "Cabibihan ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Cabibihan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120802",
+      "name": "Caibiran Central School SPED Center",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Caibiran Central School SPED Center",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120804",
+      "name": "Katipunan ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Katipunan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120805",
+      "name": "Kaulangohan ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Kaulangohan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120806",
+      "name": "Kawayanon ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Kawayanon ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120807",
+      "name": "Looc ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Looc ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120808",
+      "name": "Mainit ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 1,
+      "locationSourcePage": 68,
+      "locationSourceName": "Mainit ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120809",
+      "name": "Manlabang ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Manlabang ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120810",
+      "name": "Maurang ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Maurang ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120811",
+      "name": "Pulang Yuta ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Pulang Yuta ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120812",
+      "name": "Tomalistis ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Tomalistis ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120814",
+      "name": "Uson ES",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Uson ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120815",
+      "name": "Acaban Elementary School",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Acaban Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120816",
+      "name": "Bacolod Elementary School",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Bacolod Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120817",
+      "name": "Binongto-an ES",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Binongto-an ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120818",
+      "name": "Bool ES",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Bool ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120819",
+      "name": "Calipayan ES",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Calipayan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120820",
+      "name": "Culaba CS",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Culaba CS",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120821",
+      "name": "Habuhab ES",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Habuhab ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120822",
+      "name": "Looc ES",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 68,
+      "locationSourceName": "Looc ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120823",
+      "name": "Patag Elementary School",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Patag Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120825",
+      "name": "Salvacion Elementary School",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Salvacion Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120826",
+      "name": "San Roque ES",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "San Roque ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120827",
+      "name": "Baganito ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Baganito ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120828",
+      "name": "Balacson ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Balacson ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120829",
+      "name": "Bilwang ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Bilwang ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120830",
+      "name": "Bulalacao ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Bulalacao ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120831",
+      "name": "Burabod Elementary School",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Burabod Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120833",
+      "name": "Kansanoc ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Kansanoc ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120834",
+      "name": "Kawayan CS",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Kawayan CS",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120835",
+      "name": "L. Atillo ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "L. Atillo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120836",
+      "name": "L.E. Gozon ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "L.E. Gozon ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120837",
+      "name": "Mapuyo ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Mapuyo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120838",
+      "name": "Masagaosao ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Masagaosao ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120839",
+      "name": "Masagongsong ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Masagongsong ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120840",
+      "name": "San Lorenzo ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "San Lorenzo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120841",
+      "name": "Tubig Guinoo ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Tubig Guinoo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120842",
+      "name": "Tucdao ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Tucdao ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120843",
+      "name": "Ungale I ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Ungale I ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120844",
+      "name": "Ungale II Elementary School",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Ungale II Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120845",
+      "name": "Villa Cornejo ES",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Villa Cornejo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120846",
+      "name": "Agutay ES",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Agutay ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120847",
+      "name": "Bato-Banlas Elementary School",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Bato-Banlas Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120848",
+      "name": "Binalayan ES",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Binalayan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120849",
+      "name": "Calbani Elementary School",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Calbani Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120850",
+      "name": "Canduhao ES",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Canduhao ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120851",
+      "name": "Casibang ES",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Casibang ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120852",
+      "name": "Danao ES",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Danao ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120853",
+      "name": "Maripipi Central School",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Maripipi Central School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120854",
+      "name": "OL-OG ES",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "OL-OG ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120855",
+      "name": "Viga ES",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 69,
+      "locationSourceName": "Viga ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120856",
+      "name": "Agpangi ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 312,
+      "locationSourceName": "Agpangi ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120857",
+      "name": "Atipolo ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 312,
+      "locationSourceName": "Atipolo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120858",
+      "name": "Cornelio P. Limpiado ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 312,
+      "locationSourceName": "Cornelio P. Limpiado ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120859",
+      "name": "Larrazabal ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 312,
+      "locationSourceName": "Larrazabal ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120860",
+      "name": "Naval CS SPED Center",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 312,
+      "locationSourceName": "Naval CS SPED Center",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120862",
+      "name": "Sabang ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 2,
+      "locationSourcePage": 312,
+      "locationSourceName": "Sabang ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120863",
+      "name": "STO. NINO ELEMENTARY SCHOOL",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "STO. NINO ELEMENTARY SCHOOL",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120864",
+      "name": "Talustusan ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Talustusan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120865",
+      "name": "Anislagan ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Anislagan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120866",
+      "name": "Borac ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Borac ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120867",
+      "name": "Cabungaan ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Cabungaan ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120868",
+      "name": "CALUMPANG ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "CALUMPANG ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120869",
+      "name": "CAPIÑAHAN ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "CAPIÑAHAN ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120870",
+      "name": "Caraycaray Central School",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Caraycaray Central School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120871",
+      "name": "Catmon ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Catmon ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120872",
+      "name": "Eden Elementary School",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Eden Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120873",
+      "name": "Haguikhican ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Haguikhican ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120874",
+      "name": "Imelda ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Imelda ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120875",
+      "name": "Libtong Daku ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Libtong Daku ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120876",
+      "name": "Libtong Gamay Elementary School",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Libtong Gamay Elementary School",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120877",
+      "name": "Lico ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "Lico ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120878",
+      "name": "Lucsoon ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "Lucsoon ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120879",
+      "name": "P.S. Eamiguel ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "P.S. Eamiguel ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120880",
+      "name": "San Pablo ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "San Pablo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120881",
+      "name": "Villaconsuelo ES",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "Villaconsuelo ES",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "120882",
+      "name": "VILLACANEJA ELEMENTARY SCHOOL",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "VILLACANEJA ELEMENTARY SCHOOL",
+      "level": "elementary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "Purely ES"
+      }
+    },
+    {
+      "id": "303319",
+      "name": "Almeria National High School",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Almeria National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303320",
+      "name": "Biliran National Agricultural High School",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Biliran National Agricultural High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303321",
+      "name": "Bool National High School",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Bool National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303322",
+      "name": "Cabucgayan National School of Arts and Trade",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Cabucgayan National School of Arts and Trades",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303323",
+      "name": "Cabucgayan National High School",
+      "municipalityId": "cabucgayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Cabucgayan National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303324",
+      "name": "Culaba National Vocational School",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Culaba NVS",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303325",
+      "name": "Fidel M. Limpiado Sr. NHS",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Fidel M. Limpiado Sr. NHS",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303326",
+      "name": "Kawayan National High School",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Kawayan National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303327",
+      "name": "Lucsoon National High School",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "Lucsoon NHS",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303328",
+      "name": "Caibiran National High School",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Caibiran National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303329",
+      "name": "MARIPIPI NATIONAL VOCATIONAL SCHOOL",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Maripipi NVS",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303330",
+      "name": "Naval National High School",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 312,
+      "locationSourceName": "Naval National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303331",
+      "name": "Naval School of Fisheries",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "Naval School of Fisheries",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303332",
+      "name": "Tabunan National High School",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Tabunan National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303333",
+      "name": "Tucdao National High School",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Tucdao National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "303334",
+      "name": "Viga National High School",
+      "municipalityId": "maripipi",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Viga National High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "313201",
+      "name": "Western Biliran High School for the Arts and Culture",
+      "municipalityId": "almeria",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Western Biliran High School for the Arts & Culture",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 311,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "313202",
+      "name": "Biliran Science High School",
+      "municipalityId": "biliran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Biliran Science High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "313203",
+      "name": "ICT High School of Eastern Biliran",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Information & Communications Technology (ICT) High School of Eastern Biliran",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "313204",
+      "name": "Naval Night High School",
+      "municipalityId": "naval",
+      "sourceIds": ["deped-nid-biliran", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 313,
+      "locationSourceName": "Naval Night High School",
+      "level": "secondary",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 313,
+        "curricularOffering": "JHS with SHS"
+      }
+    },
+    {
+      "id": "500410",
+      "name": "Union Integrated School",
+      "municipalityId": "caibiran",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Union Integrated School",
+      "level": "integrated",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "ES and JHS (K to 10)"
+      }
+    },
+    {
+      "id": "500411",
+      "name": "Inasuyan Integrated School",
+      "municipalityId": "kawayan",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Inasuyan Integrated School",
+      "level": "integrated",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "ES and JHS (K to 10)"
+      }
+    },
+    {
+      "id": "501046",
+      "name": "Pinamihagan Integrated School",
+      "municipalityId": "culaba",
+      "sourceIds": ["deped-nid-biliran", "deped-mooe-2025", "deped-masterlist-2020-2021"],
+      "dashboardPage": 3,
+      "locationSourcePage": 121,
+      "locationSourceName": "Pinamihagan Integrated School",
+      "level": "integrated",
+      "levelEvidence": {
+        "sourceId": "deped-masterlist-2020-2021",
+        "schoolYear": "2020-2021",
+        "page": 312,
+        "curricularOffering": "ES and JHS (K to 10)"
+      }
+    }
+  ],
+  "gaps": [
+    "Schools outside the NID inventory, including possible private schools and colleges, are not counted.",
+    "108 municipality locations use the FY 2025 MOOE allocation table; 35 use the SY 2020-2021 address masterlist. No municipality conflicts were found among IDs present in both sources.",
+    "The dashboard timestamp updates with the page clock; checkedAt is the retrieval date, not a claimed data reference year.",
+    "School groups follow the SY 2020-2021 masterlist curricular offering, matched by school ID: Purely ES = elementary; JHS with SHS = secondary; ES and JHS (K to 10) = integrated. Later conversions or changes in grade offerings are not verified. Integrated schools are counted once, in a separate group."
+  ]
+}

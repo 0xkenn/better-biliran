@@ -84,22 +84,47 @@ button {
   transform: translateY(0);
 }
 
-.home-hero::before,
-.home-hero::after {
-  content: "";
-  pointer-events: none;
-  position: absolute;
-  width: 52rem;
-  height: 52rem;
-  right: -26rem;
-  top: -23rem;
-  border: 1px solid rgb(255 255 255 / 8%);
-  border-radius: 50%;
+.home-hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgb(1 33 104 / 94%) 0%,
+      rgb(1 33 104 / 82%) 55%,
+      rgb(1 33 104 / 72%) 100%
+    ),
+    url("/images/biliran-bridge.jpg");
+  background-position:
+    center,
+    center 60%;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
-.home-hero::after {
-  right: -19rem;
-  top: -16rem;
+.municipality-map-region {
+  cursor: pointer;
+  transition:
+    fill 0.2s ease,
+    stroke 0.2s ease;
+}
+
+.municipality-map-region[data-hovered="true"] {
+  fill: #b6cae4;
+  stroke: var(--brand-blue);
+}
+
+.municipality-map-region[data-selected="true"] {
+  fill: var(--brand-yellow);
+  stroke: var(--brand-blue);
+}
+
+.municipality-map-region:focus {
+  outline: none;
+}
+
+.municipality-map-region:focus-visible {
+  stroke: var(--brand-blue);
+  stroke-width: 10px;
+  stroke-dasharray: 16 6;
 }
 
 /* Card patterns adapted from BetterSolano. See THIRD_PARTY_NOTICES.md. */

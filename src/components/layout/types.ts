@@ -11,5 +11,5 @@ export type MobileNavigationProps = {
 };
 
 export type SiteHeaderProps = {
-  activePage?: "home" | "government";
+  activePage?: "home" | "government" | "statistics" | "municipalities";
 };

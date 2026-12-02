@@ -22,7 +22,7 @@ export function MobileNavigation({
   }
 
   return (
-    <nav aria-label={navigationLabel} className="lg:hidden">
+    <nav aria-label={navigationLabel} className="xl:hidden">
       <button
         id="mobile-menu-toggle"
         type="button"

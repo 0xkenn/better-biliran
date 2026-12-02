@@ -9,10 +9,15 @@ import type { SiteHeaderProps } from "@/components/layout/types";
 export async function SiteHeader({ activePage = "home" }: SiteHeaderProps) {
   const t = await getTranslations();
   const homeAnchor = activePage === "home" ? "" : "/";
+  const activeHref = activePage === "home" ? "/" : `/${activePage}`;
   const links = [
     { href: "/", label: t("navigation.home") },
     { href: "/government", label: t("navigation.government") },
-    { href: "#municipalities", label: t("navigation.municipalities") },
+    {
+      href: "/municipalities",
+      label: t("navigation.municipalities"),
+    },
+    { href: "/statistics", label: t("navigation.statistics") },
     { href: `${homeAnchor}#transparency`, label: t("navigation.transparency") },
     { href: `${homeAnchor}#contact`, label: t("navigation.contact") },
   ];
@@ -50,14 +55,14 @@ export async function SiteHeader({ activePage = "home" }: SiteHeaderProps) {
           </Link>
           <nav
             aria-label={t("navigation.primary")}
-            className="hidden items-center gap-7 text-sm font-medium lg:flex"
+            className="hidden items-center gap-5 text-sm font-medium xl:flex"
           >
-            {links.map((link, index) => (
+            {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                aria-current={index === (activePage === "home" ? 0 : 1) ? "page" : undefined}
-                className={`border-b-2 py-3 transition-colors hover:text-brand-blue ${index === (activePage === "home" ? 0 : 1) ? "border-brand-yellow text-brand-blue" : "border-transparent text-slate-600 hover:border-brand-yellow"}`}
+                aria-current={link.href === activeHref ? "page" : undefined}
+                className={`border-b-2 py-3 transition-colors hover:text-brand-blue ${link.href === activeHref ? "border-brand-yellow text-brand-blue" : "border-transparent text-slate-600 hover:border-brand-yellow"}`}
               >
                 {link.label}
               </Link>
@@ -65,7 +70,7 @@ export async function SiteHeader({ activePage = "home" }: SiteHeaderProps) {
           </nav>
           <a
             href={`${homeAnchor}#directory-search`}
-            className="hidden min-h-11 items-center gap-2 rounded-lg bg-brand-blue px-4 text-sm font-semibold text-white hover:bg-blue-900 lg:inline-flex"
+            className="hidden min-h-11 items-center gap-2 rounded-lg bg-brand-blue px-4 text-sm font-semibold text-white hover:bg-blue-900 xl:inline-flex"
           >
             <Icon name="search" className="size-4" />
             {t("navigation.search")}
