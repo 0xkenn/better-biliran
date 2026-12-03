@@ -1,6 +1,5 @@
 import { OfficialCard } from "@/components/cards/official-card";
 import { GovernmentSectionHeading } from "@/features/government/components/government-section-heading";
-import { OfficialSource } from "@/features/government/components/official-source";
 import { leaders } from "@/lib/public-data";
 import { getTranslations } from "@/lib/i18n";
 
@@ -33,9 +32,7 @@ export async function ProvincialLeadership() {
               name={leader.name}
               position={roles[index]}
               contact={leader.contact}
-            >
-              <OfficialSource official={leader} />
-            </OfficialCard>
+            />
           ))}
         </div>
         <p className="mt-4 text-xs leading-6 text-slate-500">{t("government.contactNote")}</p>

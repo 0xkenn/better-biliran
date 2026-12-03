@@ -6,7 +6,9 @@ import { ProvincialBoard } from "@/features/government/components/provincial-boa
 import { GovernmentDepartments } from "@/features/government/components/government-departments";
 import { MunicipalOfficials } from "@/features/government/components/municipal-officials";
 import officials from "@/assets/data/government/officials.json";
-import { formatDate } from "@/lib/public-data";
+import { leaders } from "@/lib/public-data";
+import { boardMembers, departments } from "@/features/government/data/government-data";
+import { DirectorySources } from "@/features/government/components/directory-sources";
 import { getTranslations } from "@/lib/i18n";
 
 export async function GovernmentPage() {
@@ -36,6 +38,7 @@ export async function GovernmentPage() {
               { id: "provincial-board", label: t("government.board") },
               { id: "departments", label: t("government.departments") },
               { id: "municipalities", label: t("government.municipalities") },
+              { id: "directory-sources", label: t("government.directory.sourcesTitle") },
             ].map((link) => (
               <a
                 key={link.id}
@@ -51,9 +54,18 @@ export async function GovernmentPage() {
         <ProvincialBoard />
         <GovernmentDepartments />
         <MunicipalOfficials />
-        <p className="page-container pb-10 text-center text-xs leading-6 text-slate-500">
-          {t("government.coverage", { date: formatDate(officials.checkedAt) })}
-        </p>
+        <div className="page-container pb-10">
+          <DirectorySources
+            checkedAt={officials.checkedAt}
+            officials={[
+              ...leaders,
+              ...boardMembers,
+              ...departments.flatMap((department) => (department.head ? [department.head] : [])),
+              ...departments,
+              ...leaders.flatMap((leader) => (leader.contact ? [leader.contact] : [])),
+            ]}
+          />
+        </div>
       </main>
       <SiteFooter />
     </div>

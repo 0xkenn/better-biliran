@@ -49,5 +49,7 @@ export const municipalities = [
   .sort()
   .map((name) => ({
     name,
-    officials: municipalOfficials.records.filter((record) => record.municipality === name),
+    officials: municipalOfficials.records.filter(
+      (record) => record.municipality === name && record.category === "leadership",
+    ),
   }));

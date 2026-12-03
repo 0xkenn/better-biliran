@@ -190,18 +190,47 @@ const translation = {
     head: "Listed office head",
     municipalities: "Municipal officials",
     municipalitiesHeading: "Our eight municipalities",
-    municipalitiesDescription: "Mayors and vice mayors serving Biliran's municipalities.",
+    municipalitiesDescription:
+      "Explore each municipality's leadership, council, offices, and published contacts.",
     municipalitiesBadge: "LOCAL GOVERNMENT",
     viewAll: "View All Officials",
     source: "Official source",
     officeSource: "View office information",
-    recordDetails: "Source & record details",
-    evidence: "Source evidence",
+    referencesDescription:
+      "References for provincial leadership, board members, and office contacts. Dates vary by source; later changes may not be reflected. Municipal references are listed in each municipal directory.",
+    evidence: "Reference periods",
     contactNote: "Contact details belong to the office and may be shared.",
     coverage:
       "Sources checked {{date}}. This is a selection of public records; source dates vary and later changes may not be reflected.",
-    municipalCoverage:
-      "Municipal council members, appointed municipal staff, and barangay officials are not yet included.",
+    directory: {
+      title: "{{municipality}} Officials & Office Directory | Better Biliran",
+      description:
+        "Find {{municipality}}'s mayor, vice mayor, municipal council, and selected office personnel, with government sources and published contact details.",
+      heading: "{{municipality}} officials & offices",
+      subtitle:
+        "Meet the municipal leadership, council, and office personnel serving {{municipality}}, Biliran.",
+      breadcrumb: "Breadcrumb",
+      jumpLabel: "Municipal directory sections",
+      checked: "Checked {{date}}",
+      sourcesTitle: "References & coverage",
+      appliesTo: "Records",
+      recordNotes: "Record notes",
+      leadership: "Mayor & vice mayor",
+      leadershipDescription: "2025–2028 term · Directory as of February 2026.",
+      council: "Sangguniang Bayan",
+      councilDescription: "Eight elected members, listed alphabetically · February 2026 directory.",
+      administration: "Departments & office personnel",
+      administrationDescription:
+        "Selected personnel from 2025–2026 records. Current roles may have changed.",
+      coverage:
+        "Elected officials follow DILG's February 2026 directory for the 2025–2028 term. Office personnel come from dated government reports and directories. These records are not a live roster; later changes may not be reflected.",
+      noContact: "No verified phone or email.",
+      gaps: "Barangay officials, ex-officio council representatives, and the full municipal staff roster are not yet verified. An omitted person or office does not mean the position is vacant.",
+      contactNote:
+        "Contacts are published for official business and may be shared by an office. Numbers and emails have not been test-contacted. Source placeholders and suspected email typos are withheld rather than guessed.",
+      otherMunicipalities: "Explore municipal directories",
+      back: "Back to all municipalities",
+    },
   },
   municipalities: {
     title: "Municipalities & Province Overview | Better Biliran",

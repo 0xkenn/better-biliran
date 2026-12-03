@@ -1,8 +1,7 @@
+import Link from "next/link";
 import { Icon } from "@/components/ui/icon";
-import { Card, CardBody } from "@/components/ui/card";
 import { GovernmentSectionHeading } from "@/features/government/components/government-section-heading";
-import { OfficialSource } from "@/features/government/components/official-source";
-import { municipalities } from "@/lib/public-data";
+import { municipalDirectories } from "@/features/government/data/municipal-directory-data";
 import { getTranslations } from "@/lib/i18n";
 
 export async function MunicipalOfficials() {
@@ -21,31 +20,21 @@ export async function MunicipalOfficials() {
         description={t("government.municipalitiesDescription")}
       />
       <div className="card-grid sm:grid-cols-2 lg:grid-cols-4">
-        {municipalities.map((municipality) => (
-          <Card key={municipality.name}>
-            <h3 className="card-title flex items-center gap-2 rounded-t-[11px] border-b border-slate-200 bg-blue-50/60 px-6 py-5">
-              <Icon name="pin" className="size-4" />
-              {municipality.name}
-            </h3>
-            <CardBody className="divide-y divide-slate-200 py-0">
-              {municipality.officials.map((official) => (
-                <div key={official.id} className="flex flex-1 flex-col py-6">
-                  <p className="text-[11px] text-slate-500">{official.position}</p>
-                  <p className="mt-2 min-h-12 text-sm font-semibold leading-6 text-slate-900">
-                    {official.name}
-                  </p>
-                  <div className="mt-auto pt-3">
-                    <OfficialSource official={official} />
-                  </div>
-                </div>
-              ))}
-            </CardBody>
-          </Card>
+        {municipalDirectories.map((municipality) => (
+          <Link
+            key={municipality.slug}
+            href={`/government/${municipality.slug}`}
+            className="card-surface group flex items-center gap-3 px-5 py-5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue"
+          >
+            <Icon name="building" className="size-5 shrink-0 text-brand-blue" />
+            <h3 className="flex-1 text-base font-semibold text-slate-900">{municipality.name}</h3>
+            <Icon
+              name="arrow"
+              className="size-4 shrink-0 transition-transform group-hover:translate-x-1"
+            />
+          </Link>
         ))}
       </div>
-      <p className="mt-5 text-center text-xs leading-6 text-slate-500">
-        {t("government.municipalCoverage")}
-      </p>
     </section>
   );
 }
