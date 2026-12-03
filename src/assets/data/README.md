@@ -3,8 +3,8 @@
 Public information gathered on **December 1, 2026**, for the **Province of Biliran**.
 This is an initial collection, with coverage and missing information recorded in each file.
 It includes national projects located in the province and its congressional representative.
-Mayors and vice mayors are included for all eight municipalities. Municipal councils and
-department heads still need to be collected and verified.
+Municipal records were expanded on **December 2, 2026**: all eight municipalities have
+mayors, vice mayors, eight elected council members, and selected administrative personnel.
 
 Like [BetterSolano's data folder](https://github.com/BetterSolano/bettersolano/tree/main/data),
 these are plain JSON files. They live under `src/assets/data` so Next.js Server Components can
@@ -34,7 +34,7 @@ data/
 | File                                   | Contents                                                                   |
 | -------------------------------------- | -------------------------------------------------------------------------- |
 | `government/officials.json`            | 20 provincial officials and Biliran's congressional representative         |
-| `government/municipal-officials.json`  | 16 mayors and vice mayors, grouped by municipality                         |
+| `government/municipal-officials.json`  | 80 elected municipal officials and 13 administrative/facility personnel    |
 | `government/departments/contacts.json` | 16 office, health, utility and emergency directory entries                 |
 | `transparency/budget.json`             | 2026 General Fund budget, selected Q3 SRE figures and 18 report references |
 | `transparency/projects.json`           | 10 infrastructure projects and social programs                             |
@@ -72,11 +72,35 @@ The source catalogue includes the [provincial website](https://biliran.gov.ph/),
 archive and announced its launch on May 18, 2026. Its public API was used to locate records;
 administrative fields, user accounts and unrelated metadata were not copied.
 
-Municipal names come from the DBM's 2026 Government Directory, printed page 237. The Kawayan
-vice mayor entry conflicts with UP Asian Institute of Tourism's account of its January 2026
-municipal visit. The municipal record uses Jake S. Espina from that dated account and records
-the discrepancy. These sources do not establish complete term dates or subsequent changes;
-municipal term labels remain `null`.
+Municipal elected officials now follow DILG's directory **as of February 2026**, for the
+**2025–2028** term. DILG links the Google Sheet in its official FOI response, recorded in
+`sources.json`. The public visualization query filters column B to `BILIRAN`; provincial
+rows are excluded from the import. Each of the eight municipalities has one mayor, one
+vice mayor and eight elected Sangguniang Bayan members. Ex-officio members and barangay
+officials have not been verified. Existing leadership IDs are preserved.
+
+Municipal schema version 2 adds `category`, `contact`, `checkedAt`, and (for DILG records)
+`sourceName`. Embedded municipal contacts use the same source IDs as their official.
+`sourceLocation.filteredQueryRow` is one-based within the filtered response, including
+provincial rows; it is not an original sheet row number. The response SHA-256 and query URL
+are retained in the catalogue. Name/address capitalization is normalized; raw names are
+retained. Zero-only and `-1` phone placeholders are omitted. Two `gamil.com` addresses are
+withheld and documented, not silently corrected. Published contacts may be shared by offices.
+
+DILG confirms Jake Sison Espina as Kawayan vice mayor, supporting the UP report over the
+conflicting DBM entry. DILG spells Culaba's vice mayor Leslie Ann Uyvico Jayme; the earlier
+DBM spelling and stable record ID are retained in the notes. DILG's term label does not
+prove continued incumbency through the retrieval date.
+
+The 13 administrative/facility personnel records come from PSA and DBM reports, a PhilGEPS
+procurement notice, and PhilHealth directories. These establish reported roles, not legal
+appointment status. Older 2025 records remain visibly dated and require reconfirmation.
+Only public professional contacts are used. The malformed Almeria RHU phone and ambiguous
+Naval health-office email are omitted. A full municipal staff roster is still unavailable.
+
+`/government/[municipality]` presents leadership first, then elected council members and
+administrative personnel. Peers are alphabetized rather than assigned an invented rank.
+The homepage and municipality explorer continue to select only `leadership` records.
 
 ## Financial figures
 

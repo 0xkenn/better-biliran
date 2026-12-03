@@ -1,8 +1,7 @@
 import { GovernmentSectionHeading } from "@/features/government/components/government-section-heading";
-import { OfficialSource } from "@/features/government/components/official-source";
 import { boardMembers } from "@/features/government/data/government-data";
 import { Icon } from "@/components/ui/icon";
-import { Card, CardBody, CardFooter } from "@/components/ui/card";
+import { Card, CardBody } from "@/components/ui/card";
 import { getTranslations } from "@/lib/i18n";
 
 export async function ProvincialBoard() {
@@ -33,9 +32,6 @@ export async function ProvincialBoard() {
               <h3 className="card-title text-slate-900">{member.name}</h3>
               <p className="mt-2 min-h-10 text-xs leading-5 text-slate-500">{member.position}</p>
             </CardBody>
-            <CardFooter>
-              <OfficialSource official={member} />
-            </CardFooter>
           </Card>
         ))}
       </div>

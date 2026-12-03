@@ -2,7 +2,6 @@ import { Icon } from "@/components/ui/icon";
 import { Card, CardBody, CardFooter } from "@/components/ui/card";
 import { ContactRow } from "@/components/ui/contact-row";
 import { GovernmentSectionHeading } from "@/features/government/components/government-section-heading";
-import { OfficialSource } from "@/features/government/components/official-source";
 import { departments } from "@/features/government/data/government-data";
 import { getSource, phoneHref } from "@/lib/public-data";
 import { getTranslations } from "@/lib/i18n";
@@ -40,9 +39,6 @@ export async function GovernmentDepartments() {
                         <p className="mt-1 text-xs leading-5 text-slate-500">
                           {department.head.position}
                         </p>
-                        <div className="mt-3">
-                          <OfficialSource official={department.head} />
-                        </div>
                       </div>
                     )}
                     <div className="mt-auto space-y-2 pt-5">

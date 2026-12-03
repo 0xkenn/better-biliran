@@ -615,6 +615,99 @@
       "publisher": "Department of Education",
       "publishedAt": null,
       "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "dilg-directory-foi-provenance",
+      "title": "DILG FOI response linking its official LGU directory",
+      "publisher": "Department of the Interior and Local Government",
+      "url": "https://www.foi.gov.ph/agencies/dilg/plgu-camarines-sur-and-mlgu-caramoan-department-heads/",
+      "publishedAt": "2026-04-27",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "dilg-municipal-directory-feb-2026",
+      "title": "DILG elective officials directory — February 2026",
+      "publisher": "Department of the Interior and Local Government",
+      "url": "https://docs.google.com/spreadsheets/d/1B2N5SjZEBP-29tUioFHaSk-6R_1YFGcYIkSPjuApxZw/edit#gid=1213553854",
+      "publishedAt": null,
+      "checkedAt": "2026-12-02",
+      "linkedFromSourceId": "dilg-directory-foi-provenance",
+      "retrieval": {
+        "url": "https://docs.google.com/spreadsheets/d/1B2N5SjZEBP-29tUioFHaSk-6R_1YFGcYIkSPjuApxZw/gviz/tq?gid=1213553854&tqx=out:json&tq=select%20*%20where%20B%20%3D%20%27BILIRAN%27",
+        "method": "GET",
+        "sha256": "f69d498e3e747dc249970ad9b4763c1543c8fb15b9e0d17ddee5a8e33e2abb44"
+      },
+      "notes": [
+        "Reference period: February 2026, term 2025–2028. Filter: column B equals BILIRAN. Only 80 municipal rows were imported; provincial rows were excluded.",
+        "filteredQueryRow is one-based within the returned Biliran query, including provincial rows, not a spreadsheet row number. Name capitalization is normalized; original sourceName is retained.",
+        "Zero-only and -1 phone placeholders are omitted. Two addresses with the domain gamil.com are withheld with notes. No missing phone numbers or email corrections were inferred.",
+        "Office contacts can be shared. Publication of an address is not evidence that it has been tested or is still monitored."
+      ]
+    },
+    {
+      "id": "psa-almeria-cbms-july-2025",
+      "title": "Almeria CBMS presentation — July 2025",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://rsso08.psa.gov.ph/content/psa-biliran-presents-highlights-2024-cbms-results-lgu-almeria",
+      "publishedAt": "2025-07-25",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "psa-caibiran-cbms-july-2025",
+      "title": "Caibiran CBMS presentation — July 2025",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://rsso08.psa.gov.ph/content/psa-biliran-concludes-2024-cbms-highlights-presentations-lgu-caibiran",
+      "publishedAt": "2025-08-04",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "psa-maripipi-cbms-july-2025",
+      "title": "Maripipi CBMS presentation — July 2025",
+      "publisher": "Philippine Statistics Authority",
+      "url": "https://rsso08.psa.gov.ph/content/psa-biliran-presents-preliminary-results-2024-cbms-lgu-maripipi",
+      "publishedAt": "2025-07-31",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "dbm-budget-officers-september-2026",
+      "title": "Eastern Visayas budget officers — PFMIP orientation",
+      "publisher": "Department of Budget and Management",
+      "url": "https://www.dbm.gov.ph/index.php?catid=463&highlight=WzIwMjZd&id=4292:dbm-ocho-conducts-online-orientation-on-pfmip-implementation-monitoring-table-for-lgus-in-eastern-visayas&view=article",
+      "publishedAt": "2026-09-30",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "philhealth-dots-may-2025",
+      "title": "PhilHealth facility heads and contacts — May 2025",
+      "publisher": "Philippine Health Insurance Corporation",
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_053125.pdf#page=58",
+      "publishedAt": null,
+      "checkedAt": "2026-12-02",
+      "notes": [
+        "Directory updated May 31, 2025, page 58. This records listed facility heads, not appointment instruments or verified December 2026 incumbency. The malformed Almeria phone number is omitted."
+      ]
+    },
+    {
+      "id": "philhealth-maternity-february-2025",
+      "title": "PhilHealth maternity facility heads — February 2025",
+      "publisher": "Philippine Health Insurance Corporation",
+      "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/MCP_022825.pdf#page=77",
+      "publishedAt": null,
+      "checkedAt": "2026-12-02",
+      "notes": [
+        "Directory updated February 28, 2025, page 77. Facility roles and contacts are historical."
+      ]
+    },
+    {
+      "id": "cabucgayan-bac-october-2026",
+      "title": "Cabucgayan BAC contact — water billing system procurement",
+      "publisher": "Philippine Government Electronic Procurement System / Municipality of Cabucgayan",
+      "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/SplashBidNoticeAbstractUI.aspx?BusCatID=10&DirectFrom=OpenOpp&Type=category&menuIndex=3&refID=13316200",
+      "publishedAt": "2026-10-30",
+      "checkedAt": "2026-12-02",
+      "notes": [
+        "Notice 13316200. Published BAC contact; no other position or appointment status is inferred. Procurement notices may become inactive."
+      ]
     }
   ],
   "gaps": [

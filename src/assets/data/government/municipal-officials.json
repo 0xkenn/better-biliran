@@ -1,291 +1,2310 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "jurisdiction": {
     "name": "Province of Biliran",
     "level": "province",
     "countryCode": "PH"
   },
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "coverage": {
-    "scope": "Mayors and vice mayors for all eight Biliran municipalities, based on the DBM 2026 Government Directory and dated official reports. This is not a complete municipal personnel directory.",
+    "scope": "80 municipal elected officials from the DILG February 2026 directory, with selected administrative personnel from dated government reports and facility directories.",
     "complete": false
   },
   "records": [
     {
       "id": "maria-sale",
-      "name": "Maria B. Sale",
+      "name": "Maria Balbada Sale",
       "position": "Municipal Mayor",
       "municipality": "Almeria",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["mayormeriesale2025@gmail.com"],
+        "address": "2nd Floor, Executive Building, Dela Paz Street, Poblacion, Almeria, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 11
+      },
+      "sourceName": "MARIA BALBADA SALE",
       "notes": []
     },
     {
       "id": "richard-jaguros",
-      "name": "Richard D. Jaguros",
+      "name": "Richard Docallos Jaguros",
       "position": "Municipal Vice Mayor",
       "municipality": "Almeria",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 12
+      },
+      "sourceName": "RICHARD DOCALLOS JAGUROS",
+      "notes": []
+    },
+    {
+      "id": "almeria-noel-dela-pena-salloman",
+      "name": "Noel Dela Peña Salloman",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 13
+      },
+      "sourceName": "NOEL DELA PEÑA SALLOMAN",
+      "notes": []
+    },
+    {
+      "id": "almeria-ester-catigbe-quijano",
+      "name": "Ester Catigbe Quijano",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 14
+      },
+      "sourceName": "ESTER CATIGBE QUIJANO",
+      "notes": []
+    },
+    {
+      "id": "almeria-amelita-valiente-morillo",
+      "name": "Amelita Valiente Morillo",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 15
+      },
+      "sourceName": "AMELITA VALIENTE MORILLO",
+      "notes": []
+    },
+    {
+      "id": "almeria-francis-lloyd-del-rosario-labagala",
+      "name": "Francis Lloyd Del Rosario Labagala",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 16
+      },
+      "sourceName": "FRANCIS LLOYD DEL ROSARIO LABAGALA",
+      "notes": []
+    },
+    {
+      "id": "almeria-willy-barrina-cabuquin",
+      "name": "Willy Barrina Cabuquin",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 17
+      },
+      "sourceName": "WILLY BARRINA CABUQUIN",
+      "notes": []
+    },
+    {
+      "id": "almeria-florante-corto-agajan",
+      "name": "Florante Corto Agajan",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 18
+      },
+      "sourceName": "FLORANTE CORTO AGAJAN",
+      "notes": []
+    },
+    {
+      "id": "almeria-liza-nierra-labor",
+      "name": "Liza Nierra Labor",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 19
+      },
+      "sourceName": "LIZA NIERRA LABOR",
+      "notes": []
+    },
+    {
+      "id": "almeria-sammy-arnejo-sale",
+      "name": "Sammy Arnejo Sale",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Almeria",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sboffice47@gmail.com"],
+        "address": "2nd Floor, Legislative Building, Dela Paz Street, Poblacion, Almeria, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 20
+      },
+      "sourceName": "SAMMY ARNEJO SALE",
       "notes": []
     },
     {
       "id": "grace-casil",
-      "name": "Grace J. Casil",
+      "name": "Grace Juaniza Casil",
       "position": "Municipal Mayor",
       "municipality": "Biliran",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Biliran Municipal Hall, San Isidro Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 21
+      },
+      "sourceName": "GRACE JUANIZA CASIL",
       "notes": []
     },
     {
       "id": "benedicto-corpin",
-      "name": "Benedicto E. Corpin",
+      "name": "Benedicto Escalante Corpin",
       "position": "Municipal Vice Mayor",
       "municipality": "Biliran",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["bcorpin05@gmail.com"],
+        "address": "Old Municipal Building Brgy San Isidro Biliran Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 22
+      },
+      "sourceName": "BENEDICTO ESCALANTE CORPIN",
+      "notes": []
+    },
+    {
+      "id": "biliran-anthony-cale-penaflor",
+      "name": "Anthony Cale Penaflor",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["anthonypenaflor@yahoo.com"],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 23
+      },
+      "sourceName": "ANTHONY CALE PENAFLOR",
+      "notes": []
+    },
+    {
+      "id": "biliran-neil-francis-corpin-penaflor",
+      "name": "Neil Francis Corpin Penaflor",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["neilfrancis_12@yahoo.com"],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 24
+      },
+      "sourceName": "NEIL FRANCIS CORPIN PENAFLOR",
+      "notes": []
+    },
+    {
+      "id": "biliran-eufemio-pacatang-penaflor",
+      "name": "Eufemio Pacatang Penaflor",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 25
+      },
+      "sourceName": "EUFEMIO PACATANG PENAFLOR",
+      "notes": [
+        "The source lists penafloreufemio57@gamil.com. This address is withheld from contact links because the domain may be a typo; it has not been corrected by assumption."
+      ]
+    },
+    {
+      "id": "biliran-mario-alensonorin-nierras",
+      "name": "Mario Alensonorin Nierras",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["marionierras.sr@gmail.com"],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 26
+      },
+      "sourceName": "MARIO ALENSONORIN NIERRAS",
+      "notes": []
+    },
+    {
+      "id": "biliran-jonas-velarde-jadulco-jr",
+      "name": "Jonas Velarde Jadulco Jr",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["jonasjadulco90@gmail.com"],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 27
+      },
+      "sourceName": "JONAS VELARDE JADULCO JR",
+      "notes": []
+    },
+    {
+      "id": "biliran-leandro-batongbacal-enage",
+      "name": "Leandro Batongbacal Enage",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["k_enage@yahoo.com"],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 28
+      },
+      "sourceName": "LEANDRO BATONGBACAL ENAGE",
+      "notes": []
+    },
+    {
+      "id": "biliran-ernesto-alburo-gelizon",
+      "name": "Ernesto Alburo Gelizon",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["ernestogelizon971@gmail.com"],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 29
+      },
+      "sourceName": "ERNESTO ALBURO GELIZON",
+      "notes": []
+    },
+    {
+      "id": "biliran-antonio-igano-renola",
+      "name": "Antonio Igano Renola",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Biliran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["legislativebiliran@gmail.com"],
+        "address": "Old Municipal Hall, San Isidro Biliran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 30
+      },
+      "sourceName": "ANTONIO IGANO RENOLA",
       "notes": []
     },
     {
       "id": "gemma-adobo",
-      "name": "Gemma G. Adobo",
+      "name": "Gemma Garcia Adobo",
       "position": "Municipal Mayor",
       "municipality": "Cabucgayan",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 directory and November 17, 2026 PIA report",
-      "sourceIds": ["dbm-government-directory-2026", "kasabangan-road-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["gemmaadobo14@gmail.com"],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": [
+        "dilg-municipal-directory-feb-2026",
+        "dbm-government-directory-2026",
+        "kasabangan-road-2026"
+      ],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 31
+      },
+      "sourceName": "GEMMA GARCIA ADOBO",
       "notes": []
     },
     {
       "id": "theodore-cordeta",
-      "name": "Theodore D. Cordeta",
+      "name": "Theodore Derilon Cordeta",
       "position": "Municipal Vice Mayor",
       "municipality": "Cabucgayan",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["cordetajojo14@gmail.com"],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 32
+      },
+      "sourceName": "THEODORE DERILON CORDETA",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-mariel-bron-oledan",
+      "name": "Mariel Bron Oledan",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 33
+      },
+      "sourceName": "MARIEL BRON OLEDAN",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-ma-rojivyl-sanico-oledan",
+      "name": "Ma. Rojivyl Sanico Oledan",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["orojivyl@gmail.com"],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 34
+      },
+      "sourceName": "MA. ROJIVYL SANICO OLEDAN",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-alex-dadizon-villamor",
+      "name": "Alex Dadizon Villamor",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 35
+      },
+      "sourceName": "ALEX DADIZON VILLAMOR",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-salome-cordeta-farinas",
+      "name": "Salome Cordeta Fariñas",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 36
+      },
+      "sourceName": "SALOME CORDETA FARIÑAS",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-paul-tan-juntilla",
+      "name": "Paul Tan Juntilla",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Legislative Building / Lgu Cabucgayan"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 37
+      },
+      "sourceName": "PAUL TAN JUNTILLA",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-edwin-tagalog-igano",
+      "name": "Edwin Tagalog Igano",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 38
+      },
+      "sourceName": "EDWIN TAGALOG IGANO",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-jose-marie-ticoy-torregoza",
+      "name": "Jose Marie Ticoy Torregoza",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Legislative Building Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 39
+      },
+      "sourceName": "JOSE MARIE TICOY TORREGOZA",
+      "notes": []
+    },
+    {
+      "id": "cabucgayan-ruben-ayoste-sabornido",
+      "name": "Ruben Ayoste Sabornido",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Cabucgayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Brgy. Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 40
+      },
+      "sourceName": "RUBEN AYOSTE SABORNIDO",
       "notes": []
     },
     {
       "id": "rhodessa-revita",
-      "name": "Rhodessa D. Revita",
+      "name": "Rhodessa Delante Revita",
       "position": "Municipal Mayor",
       "municipality": "Caibiran",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["mmo.lgucaibiran@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 41
+      },
+      "sourceName": "RHODESSA DELANTE REVITA",
       "notes": []
     },
     {
       "id": "linda-baleyos",
-      "name": "Linda V. Baleyos",
+      "name": "Linda Vermug Baleyos",
       "position": "Municipal Vice Mayor",
       "municipality": "Caibiran",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["lindavbaleyos@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 42
+      },
+      "sourceName": "LINDA VERMUG BALEYOS",
+      "notes": []
+    },
+    {
+      "id": "caibiran-jasper-aldrich-earl-desacada-maderazo",
+      "name": "Jasper Aldrich Earl Desacada Maderazo",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["jasperaldrichearlmaderazo@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 43
+      },
+      "sourceName": "JASPER ALDRICH EARL DESACADA MADERAZO",
+      "notes": []
+    },
+    {
+      "id": "caibiran-leo-daang-insigne",
+      "name": "Leo Daang Insigne",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["leoinsigne@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 44
+      },
+      "sourceName": "LEO DAANG INSIGNE",
+      "notes": []
+    },
+    {
+      "id": "caibiran-nelson-garcia-corpin",
+      "name": "Nelson Garcia Corpin",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": [],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 45
+      },
+      "sourceName": "NELSON GARCIA CORPIN",
+      "notes": [
+        "The source lists nelsoncorpin@gamil.com. This address is withheld from contact links because the domain may be a typo; it has not been corrected by assumption."
+      ]
+    },
+    {
+      "id": "caibiran-katherine-lee-pantaleon",
+      "name": "Katherine Lee Pantaleon",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["katherinepantaleon@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 46
+      },
+      "sourceName": "KATHERINE LEE PANTALEON",
+      "notes": []
+    },
+    {
+      "id": "caibiran-joemari-go-sia",
+      "name": "Joemari Go Sia",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["jmgosia081994@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 47
+      },
+      "sourceName": "JOEMARI GO SIA",
+      "notes": []
+    },
+    {
+      "id": "caibiran-leny-hemongala-azur",
+      "name": "Leny Hemongala Azur",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["lenyazur@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 48
+      },
+      "sourceName": "LENY HEMONGALA AZUR",
+      "notes": []
+    },
+    {
+      "id": "caibiran-marilyn-canete-joboco",
+      "name": "Marilyn Cañete Joboco",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["jobocomarilyn@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 49
+      },
+      "sourceName": "MARILYN CAÑETE JOBOCO",
+      "notes": []
+    },
+    {
+      "id": "caibiran-victor-ulid-maderazo-jr",
+      "name": "Victor Ulid Maderazo Jr.",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Caibiran",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["maderazovictor@gmail.com"],
+        "address": "Brgy. Palanay, Caibiran, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 50
+      },
+      "sourceName": "VICTOR ULID MADERAZO JR.",
       "notes": []
     },
     {
       "id": "humphrey-olimba",
-      "name": "Humphrey B. Olimba",
+      "name": "Humphrey Borromeo Olimba",
       "position": "Municipal Mayor",
       "municipality": "Culaba",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["humphreyolimba@gmail.com"],
+        "address": "Municipal Main Bldg. Nat'l. Highway, Brgy. Marvel, Culaba, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 51
+      },
+      "sourceName": "HUMPHREY BORROMEO OLIMBA",
       "notes": []
     },
     {
       "id": "lesli-ann-uyvico-jayme",
-      "name": "Lesli Ann Uyvico-Jayme",
+      "name": "Leslie Ann Uyvico Jayme",
       "position": "Municipal Vice Mayor",
       "municipality": "Culaba",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["lesliejayme@gmail.com"],
+        "address": "Brgy. Marvel, Culaba, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 52
+      },
+      "sourceName": "LESLIE ANN UYVICO JAYME",
+      "notes": [
+        "DILG spells the name Leslie Ann Uyvico Jayme; DBM spells it Lesli Ann Uyvico-Jayme. This record follows DILG and preserves the existing record ID."
+      ]
+    },
+    {
+      "id": "culaba-olivia-dugang-yu",
+      "name": "Olivia Dugang Yu",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["oliviadugangyu@gmail.com"],
+        "address": "Brgy. Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 53
+      },
+      "sourceName": "OLIVIA DUGANG YU",
+      "notes": []
+    },
+    {
+      "id": "culaba-erika-hazel-ann-uyvico-tabao",
+      "name": "Erika Hazel Ann Uyvico Tabao",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09171489770"],
+        "emails": ["negosyanteh@gmail.com"],
+        "address": "Brgy. Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 54
+      },
+      "sourceName": "ERIKA HAZEL ANN UYVICO TABAO",
+      "notes": []
+    },
+    {
+      "id": "culaba-jesse-clyde-pongos-pedrosa",
+      "name": "Jesse Clyde Pongos Pedrosa",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09272859195"],
+        "emails": ["sangguniangbayanculaba@gmail.com"],
+        "address": "National Road Brgy. Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 55
+      },
+      "sourceName": "JESSE CLYDE PONGOS PEDROSA",
+      "notes": []
+    },
+    {
+      "id": "culaba-myra-gonzal-ortega",
+      "name": "Myra Gonzal Ortega",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["myraortega2025@gmail.com"],
+        "address": "Brgy. Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 56
+      },
+      "sourceName": "MYRA GONZAL ORTEGA",
+      "notes": []
+    },
+    {
+      "id": "culaba-jose-catenza-dayoha-jr",
+      "name": "Jose Catenza Dayoha Jr",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sangguniangbayanculaba@gmail.com"],
+        "address": "Legislative, National Highway Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 57
+      },
+      "sourceName": "JOSE CATENZA DAYOHA JR",
+      "notes": []
+    },
+    {
+      "id": "culaba-rhodora-estadillo-amoroto",
+      "name": "Rhodora Estadillo Amoroto",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["amorotorhodora.75@gmail.com"],
+        "address": "Brgy. Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 58
+      },
+      "sourceName": "RHODORA ESTADILLO AMOROTO",
+      "notes": []
+    },
+    {
+      "id": "culaba-tito-alcala-reveldez",
+      "name": "Tito Alcala Reveldez",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["rreveldez@gmail.com"],
+        "address": "Brgy. Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 59
+      },
+      "sourceName": "TITO ALCALA REVELDEZ",
+      "notes": []
+    },
+    {
+      "id": "culaba-epifanio-merwa-punay-jr",
+      "name": "Epifanio Merwa Punay Jr",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Culaba",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["sangguniangbayanculaba@gmail.com"],
+        "address": "Legislative, National Highway Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 60
+      },
+      "sourceName": "EPIFANIO MERWA PUNAY JR",
       "notes": []
     },
     {
       "id": "rodolfo-espina-sr",
-      "name": "Rodolfo J. Espina, Sr.",
+      "name": "Rodolfo Jimenez Espina Sr",
       "position": "Municipal Mayor",
       "municipality": "Kawayan",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 directory and January 26, 2026 event reported February 15, 2026",
-      "sourceIds": ["dbm-government-directory-2026", "up-ait-kawayan-partnership-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": [
+        "dilg-municipal-directory-feb-2026",
+        "dbm-government-directory-2026",
+        "up-ait-kawayan-partnership-2026"
+      ],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 61
+      },
+      "sourceName": "RODOLFO JIMENEZ ESPINA SR",
       "notes": []
     },
     {
       "id": "jake-espina",
-      "name": "Jake S. Espina",
+      "name": "Jake Sison Espina",
       "position": "Municipal Vice Mayor",
       "municipality": "Kawayan",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "January 26, 2026 event reported February 15, 2026",
-      "sourceIds": ["dbm-government-directory-2026", "up-ait-kawayan-partnership-2026"],
+      "contact": {
+        "phones": [],
+        "emails": ["sbkawayan@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": [
+        "dilg-municipal-directory-feb-2026",
+        "dbm-government-directory-2026",
+        "up-ait-kawayan-partnership-2026"
+      ],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 62
+      },
+      "sourceName": "JAKE SISON ESPINA",
       "notes": [
-        "The DBM 2026 directory lists Tani S. Patiño as vice mayor. This record follows UP Asian Institute of Tourism's dated firsthand account, which identifies Jake S. Espina as vice mayor at its January 26, 2026 municipal partnership event. The conflicting directory entry is retained here for review."
+        "The DBM 2026 directory lists Tani S. Patiño as vice mayor. This record follows UP Asian Institute of Tourism's dated firsthand account, which identifies Jake S. Espina as vice mayor at its January 26, 2026 municipal partnership event. The conflicting directory entry is retained here for review.",
+        "The DILG February 2026 directory independently identifies Jake Sison Espina as vice mayor for the 2025–2028 term."
       ]
     },
     {
-      "id": "joseph-caingcoy",
-      "name": "Joseph C. Caingcoy",
-      "position": "Municipal Mayor",
-      "municipality": "Maripipi",
+      "id": "kawayan-von-wendel-logro-ampong",
+      "name": "Von Wendel Logro Ampong",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 63
+      },
+      "sourceName": "VON WENDEL LOGRO AMPONG",
+      "notes": []
+    },
+    {
+      "id": "kawayan-absalon-nierves-lubaton",
+      "name": "Absalon Nierves Lubaton",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09355900013"],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 64
+      },
+      "sourceName": "ABSALON NIERVES LUBATON",
+      "notes": []
+    },
+    {
+      "id": "kawayan-steve-chuckie-cayubit-seno",
+      "name": "Steve Chuckie Cayubit Seno",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535079549"],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 65
+      },
+      "sourceName": "STEVE CHUCKIE CAYUBIT SENO",
+      "notes": []
+    },
+    {
+      "id": "kawayan-joselito-pabelada-catigbe-jr",
+      "name": "Joselito Pabelada Catigbe Jr",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09774332850"],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 66
+      },
+      "sourceName": "JOSELITO PABELADA CATIGBE JR",
+      "notes": []
+    },
+    {
+      "id": "kawayan-ma-erica-rowin-flores-catigbe",
+      "name": "Ma. Erica Rowin Flores Catigbe",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 67
+      },
+      "sourceName": "MA. ERICA ROWIN FLORES CATIGBE",
+      "notes": []
+    },
+    {
+      "id": "kawayan-renito-labanancia-villaflores",
+      "name": "Renito Labanancia Villaflores",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09544579976"],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 68
+      },
+      "sourceName": "RENITO LABANANCIA VILLAFLORES",
+      "notes": []
+    },
+    {
+      "id": "kawayan-rosfido-aguilar-docdoc-sr",
+      "name": "Rosfido Aguilar Docdoc Sr",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09455242875"],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 69
+      },
+      "sourceName": "ROSFIDO AGUILAR DOCDOC SR",
+      "notes": []
+    },
+    {
+      "id": "kawayan-jobwillard-mapa-victorioso",
+      "name": "Jobwillard Mapa Victorioso",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Kawayan",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["lgukawayanbiliran@gmail.com"],
+        "address": "Legislative Building Poblacion,kawayan,biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 70
+      },
+      "sourceName": "JOBWILLARD MAPA VICTORIOSO",
+      "notes": []
+    },
+    {
+      "id": "joseph-caingcoy",
+      "name": "Joseph Canonoy Caingcoy",
+      "position": "Municipal Mayor",
+      "municipality": "Maripipi",
+      "category": "leadership",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["mayorjcc22@gmail.com"],
+        "address": "Maripipi Government Center Brgy. Ermita Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 71
+      },
+      "sourceName": "JOSEPH CANONOY CAINGCOY",
       "notes": []
     },
     {
       "id": "getulio-casio",
-      "name": "Getulio A. Casio",
+      "name": "Getulio Ambrocio Casio",
       "position": "Municipal Vice Mayor",
       "municipality": "Maripipi",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["getuliocasio@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 72
+      },
+      "sourceName": "GETULIO AMBROCIO CASIO",
+      "notes": []
+    },
+    {
+      "id": "maripipi-larry-radam-llever",
+      "name": "Larry Radam Llever",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["larryllever@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 73
+      },
+      "sourceName": "LARRY RADAM LLEVER",
+      "notes": []
+    },
+    {
+      "id": "maripipi-neysa-erin-sabdula-macorol",
+      "name": "Neysa Erin Sabdula Macorol",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["nem533891@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 74
+      },
+      "sourceName": "NEYSA ERIN SABDULA MACOROL",
+      "notes": []
+    },
+    {
+      "id": "maripipi-bonifacio-robinson-pulvera",
+      "name": "Bonifacio Robinson Pulvera",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["bonipulvera@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 75
+      },
+      "sourceName": "BONIFACIO ROBINSON PULVERA",
+      "notes": []
+    },
+    {
+      "id": "maripipi-mervin-llever-macorol",
+      "name": "Mervin Llever Macorol",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["angelicalacernamacorol@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 76
+      },
+      "sourceName": "MERVIN LLEVER MACOROL",
+      "notes": []
+    },
+    {
+      "id": "maripipi-rino-culibra-mulles",
+      "name": "Rino Culibra Mulles",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["rhinzkieyk19@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 77
+      },
+      "sourceName": "RINO CULIBRA MULLES",
+      "notes": []
+    },
+    {
+      "id": "maripipi-arnolda-rutchel-mejarito-albelda",
+      "name": "Arnolda Rutchel Mejarito Albelda",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["rutchelalbelda@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 78
+      },
+      "sourceName": "ARNOLDA RUTCHEL MEJARITO ALBELDA",
+      "notes": []
+    },
+    {
+      "id": "maripipi-daisy-pernites-salonoy",
+      "name": "Daisy Pernites Salonoy",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["daisysalonoy534@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 79
+      },
+      "sourceName": "DAISY PERNITES SALONOY",
+      "notes": []
+    },
+    {
+      "id": "maripipi-juan-dela-cruz-asugas-jr",
+      "name": "Juan Dela Cruz Asugas Jr.",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Maripipi",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["asugasjun01@gmail.com"],
+        "address": "Legislative Building San Miguel St. Binongto-An Maripipi Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 80
+      },
+      "sourceName": "JUAN DELA CRUZ ASUGAS JR.",
       "notes": []
     },
     {
       "id": "gretchen-stephanie-espina",
-      "name": "Gretchen Stephanie M. Espina",
+      "name": "Gretchen Stephanie Mendiola Espina",
       "position": "Municipal Mayor",
       "municipality": "Naval",
+      "category": "leadership",
       "selectionType": "elected",
-      "termLabel": null,
+      "termLabel": "2025–2028",
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 directory and October 21, 2026 provincial report",
-      "sourceIds": ["dbm-government-directory-2026", "education-assistance-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
+      "contact": {
+        "phones": [],
+        "emails": ["gretchenespina.lgunaval@gmail.com"],
+        "address": "Municipal Building, P. Inocentes Street, Barangay P.I. Garcia, Naval, Biliran"
       },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": [
+        "dilg-municipal-directory-feb-2026",
+        "dbm-government-directory-2026",
+        "education-assistance-2026"
+      ],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 81
+      },
+      "sourceName": "GRETCHEN STEPHANIE MENDIOLA ESPINA",
       "notes": []
     },
     {
       "id": "nick-arthur-parilla",
-      "name": "Nick Arthur V. Parilla",
+      "name": "Nick Arthur Velasquez Parilla",
       "position": "Municipal Vice Mayor",
       "municipality": "Naval",
+      "category": "leadership",
       "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026", "dbm-government-directory-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 82
+      },
+      "sourceName": "NICK ARTHUR VELASQUEZ PARILLA",
+      "notes": []
+    },
+    {
+      "id": "naval-camilo-supremo-castro",
+      "name": "Camilo Supremo Castro",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 83
+      },
+      "sourceName": "CAMILO SUPREMO CASTRO",
+      "notes": []
+    },
+    {
+      "id": "naval-jose-antonio-espina-paras",
+      "name": "Jose Antonio Espina Paras",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 84
+      },
+      "sourceName": "JOSE ANTONIO ESPINA PARAS",
+      "notes": []
+    },
+    {
+      "id": "naval-george-cordero-dela-pena",
+      "name": "George Cordero Dela Peña",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 85
+      },
+      "sourceName": "GEORGE CORDERO DELA PEÑA",
+      "notes": []
+    },
+    {
+      "id": "naval-gregory-tan-pastor",
+      "name": "Gregory Tan Pastor",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 86
+      },
+      "sourceName": "GREGORY TAN PASTOR",
+      "notes": []
+    },
+    {
+      "id": "naval-vicente-villacrusis-curso-jr",
+      "name": "Vicente Villacrusis Curso Jr.",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 87
+      },
+      "sourceName": "VICENTE VILLACRUSIS CURSO JR.",
+      "notes": []
+    },
+    {
+      "id": "naval-ben-tomarong-olid",
+      "name": "Ben Tomarong Olid",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 88
+      },
+      "sourceName": "BEN TOMARONG OLID",
+      "notes": []
+    },
+    {
+      "id": "naval-ofelia-tabla-espina",
+      "name": "Ofelia Tabla Espina",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 89
+      },
+      "sourceName": "OFELIA TABLA ESPINA",
+      "notes": []
+    },
+    {
+      "id": "naval-lloyd-francis-cotejar-ebio",
+      "name": "Lloyd Francis Cotejar Ebio",
+      "position": "Sangguniang Bayan Member",
+      "municipality": "Naval",
+      "category": "council",
+      "selectionType": "elected",
+      "termLabel": "2025–2028",
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["0535078259"],
+        "emails": ["sangguniangbayan.lgunaval@gmail.com"],
+        "address": "2nd Floor, New Legislative Building, Barangay P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "DILG directory as of February 2026; 2025–2028 term",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dilg-municipal-directory-feb-2026"],
+      "sourceLocation": {
+        "sheet": "Consolidated Directory as February 2026",
+        "filteredQueryRow": 90
+      },
+      "sourceName": "LLOYD FRANCIS COTEJAR EBIO",
+      "notes": []
+    },
+    {
+      "id": "almeria-airoll-lebajan",
+      "name": "Airoll Lebajan",
+      "position": "Municipal Assessor",
+      "municipality": "Almeria",
+      "category": "administration",
+      "selectionType": "reported-office-role",
       "termLabel": null,
       "district": null,
       "contactId": null,
-      "evidencePeriod": "2026 government directory",
-      "sourceIds": ["dbm-government-directory-2026"],
-      "sourceLocation": {
-        "pdfPage": 241,
-        "printedPage": "237"
-      },
+      "contact": null,
+      "evidencePeriod": "July 21, 2025 event; report published July 25, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["psa-almeria-cbms-july-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "biliran-lyda-u-gayrama",
+      "name": "Lyda U. Gayrama",
+      "position": "Municipal Budget Officer / Tourism Officer",
+      "municipality": "Biliran",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": null,
+      "evidencePeriod": "September 2, 2026 event; report published September 30, 2026",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dbm-budget-officers-september-2026"],
       "notes": []
+    },
+    {
+      "id": "cabucgayan-romano-tanguihan-talaogon",
+      "name": "Romano Tanguihan Talaogon",
+      "position": "Bids and Awards Committee Chairman",
+      "municipality": "Cabucgayan",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09776429265"],
+        "emails": ["romanotalaogon9@gmail.com"],
+        "address": "Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "Procurement notice published October 30, 2026",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["cabucgayan-bac-october-2026"],
+      "notes": [
+        "Contact is for procurement inquiries. The source identifies a committee role, not an appointment instrument."
+      ]
+    },
+    {
+      "id": "caibiran-armee-s-rostata",
+      "name": "Armee S. Rostata",
+      "position": "Local Disaster Risk Reduction and Management Officer II",
+      "municipality": "Caibiran",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": null,
+      "evidencePeriod": "July 29, 2025 event; report published August 4, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["psa-caibiran-cbms-july-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "maripipi-lou-stanley-pulvera",
+      "name": "Lou Stanley Pulvera",
+      "position": "Municipal Planning and Development Coordinator",
+      "municipality": "Maripipi",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": null,
+      "evidencePeriod": "July 24, 2025 event; report published July 31, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["psa-maripipi-cbms-july-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "naval-ann-marie-b-meracap",
+      "name": "Ann-Marie B. Meracap",
+      "position": "Municipal Budget Officer",
+      "municipality": "Naval",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": null,
+      "evidencePeriod": "September 2, 2026 event; report published September 30, 2026",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["dbm-budget-officers-september-2026"],
+      "notes": []
+    },
+    {
+      "id": "almeria-dr-christopher-d-casas",
+      "name": "Dr. Christopher D. Casas",
+      "position": "Listed Head, Rural Health Unit",
+      "municipality": "Almeria",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": [],
+        "emails": ["rhualmeria2016@gmail.com"],
+        "address": "Sitio Bliss, Jamorawon, Almeria, Biliran"
+      },
+      "evidencePeriod": "PhilHealth directory updated May 31, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["philhealth-dots-may-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "biliran-dr-gabino-s-velasquez-iv",
+      "name": "Dr. Gabino S. Velasquez IV",
+      "position": "Listed Head, Rural Health Unit",
+      "municipality": "Biliran",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09954048094"],
+        "emails": ["rhubiliran2015@gmail.com"],
+        "address": "San Roque, Biliran, Biliran"
+      },
+      "evidencePeriod": "PhilHealth directory updated May 31, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["philhealth-dots-may-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "cabucgayan-dr-julieta-tan",
+      "name": "Dr. Julieta Tan",
+      "position": "Listed Head, Rural Health Unit",
+      "municipality": "Cabucgayan",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09759616856"],
+        "emails": ["rhucabucgayan1@gmail.com"],
+        "address": "San Rique St., Magbangon, Cabucgayan, Biliran"
+      },
+      "evidencePeriod": "PhilHealth directory updated May 31, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["philhealth-dots-may-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "culaba-dr-estrella-p-pedrosa",
+      "name": "Dr. Estrella P. Pedrosa",
+      "position": "Listed Head, Rural Health Unit TB-DOTS Center",
+      "municipality": "Culaba",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09355088696"],
+        "emails": ["rhuculaba@gmail.com"],
+        "address": "Marvel, Culaba, Biliran"
+      },
+      "evidencePeriod": "PhilHealth directory updated May 31, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["philhealth-dots-may-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "kawayan-dr-christine-s-balasbas",
+      "name": "Dr. Christine S. Balasbas",
+      "position": "Listed Head, Rural Health Unit",
+      "municipality": "Kawayan",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09154902732"],
+        "emails": ["rhukawayan@yahoo.com"],
+        "address": "Poblacion, Kawayan, Biliran"
+      },
+      "evidencePeriod": "PhilHealth directory updated May 31, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["philhealth-dots-may-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "caibiran-dr-dionesio-b-plaza",
+      "name": "Dr. Dionesio B. Plaza",
+      "position": "Listed Head, Rural Health Unit",
+      "municipality": "Caibiran",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09171248588", "09178664064"],
+        "emails": ["rhucaibiran@gmail.com"],
+        "address": "Annex RHU Building, Santiago St., Palenque, Caibiran, Biliran"
+      },
+      "evidencePeriod": "PhilHealth directory updated February 28, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["philhealth-maternity-february-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed."
+      ]
+    },
+    {
+      "id": "naval-dr-fernando-b-montejo",
+      "name": "Dr. Fernando B. Montejo",
+      "position": "Listed Head, Municipal Health Office and Birthing Home",
+      "municipality": "Naval",
+      "category": "administration",
+      "selectionType": "reported-office-role",
+      "termLabel": null,
+      "district": null,
+      "contactId": null,
+      "contact": {
+        "phones": ["09685501159", "0535000108"],
+        "emails": [],
+        "address": "P. Inocentes St., P.I. Garcia, Naval, Biliran"
+      },
+      "evidencePeriod": "PhilHealth directory updated February 28, 2025",
+      "checkedAt": "2026-12-02",
+      "sourceIds": ["philhealth-maternity-february-2025"],
+      "notes": [
+        "Historical source: current incumbency and contact availability have not been reconfirmed.",
+        "The extracted office email has an ambiguous first character and is omitted rather than guessed."
+      ]
     }
   ],
   "gaps": [
-    "Municipal council members, ex-officio members, appointed department heads and barangay officials have not yet been verified or collected.",
-    "The directory identifies officials in its 2026 edition but does not establish exact term dates or a common date for every municipal entry. Term labels and contact IDs remain null.",
-    "A source check on December 1, 2026 does not establish that no changes occurred after the source evidence dates.",
-    "Kawayan vice mayor sources conflict; the record uses the dated UP Asian Institute of Tourism event report and documents the differing DBM entry."
+    "Barangay officials, ex-officio council representatives and a complete municipal personnel roster have not been verified.",
+    "Administrative records identify published roles, not appointment instruments. Records based on 2025 reports remain historical and require reconfirmation.",
+    "DILG records reflect February 2026, not a live roster. Later vacancies, replacements and contact changes may not be reflected.",
+    "Two suspect email domains and placeholder phone numbers are withheld. Missing contacts are not inferred.",
+    "Kawayan vice mayor and Culaba vice mayor name differences are preserved in the relevant record notes."
   ]
 }

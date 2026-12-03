@@ -4,7 +4,10 @@ These folders follow the public sections in [BetterSolano's main branch](https:/
 and [website](https://bettersolano.org/), adapted for Better Biliran.
 
 `home` is the current homepage. It uses public data for search, leadership, municipalities,
-financial summaries, and contacts. `government` provides the full officials and office directory.
+financial summaries, and contacts. `government` provides the provincial directory and eight
+municipal directories at `/government/[municipality]` (for example, `/government/almeria`).
+Municipal directories show the mayor, vice mayor, elected council, and selected administrative
+personnel, with dated official sources and explicit coverage gaps.
 `statistics` provides dated provincial charts and interactive municipality comparisons at `/statistics`.
 `municipalities` provides one province overview and interactive municipality explorer at `/municipalities`.
 Municipal selections update details within the same page; individual municipality routes are not exposed.
@@ -28,7 +31,7 @@ are built. `coming-soon` is the previous holding screen.
 | `coming-soon`    | Previous building-in-progress screen                                      | None                                                                  | `comingSoon`      |
 | `home`           | Public homepage, directory search, leadership, budget, and contacts       | `/` (active)                                                          | `home`            |
 | `services`       | Service directory, categories, requirements, fees, and office details     | `/services`, `/services/category/[category]`, `/services/[slug]`      | `services`        |
-| `government`     | Government overview, officials, and offices                               | `/government` (active); `/government/officials` (planned)             | `government`      |
+| `government`     | Government overview, officials, and offices                               | `/government`, `/government/[municipality]` (active)                  | `government`      |
 | `statistics`     | Population, households, municipality comparisons, economy, and budget     | `/statistics` (active)                                                | `statistics`      |
 | `municipalities` | Province overview, interactive map, local statistics, schools and leaders | `/municipalities` (active)                                            | `municipalities`  |
 | `legislative`    | Ordinances and resolutions                                                | `/legislative`, `/legislative/ordinances`, `/legislative/resolutions` | `legislative`     |
@@ -91,7 +94,10 @@ structure; Biliran's officials, contacts, requirements, fees, and statistics nee
 The public data collection is in [`src/assets/data`](../assets/data/README.md), grouped into
 `services/`, `government/`, `transparency/`, and `legislative/`. Office contacts live in
 `government/departments/`; municipal mayors and vice mayors are in
-`government/municipal-officials.json`. The shared source catalogue stays in `data/sources.json`.
+`government/municipal-officials.json`, alongside council members and selected administrative
+personnel. Municipal contacts are embedded in each municipal record and share its source IDs.
+The homepage and municipality explorer select only leadership records. The shared source
+catalogue stays in `data/sources.json`.
 Import JSON directly from its folder and read its coverage and date notes before displaying a
 record. The homepage displays selected records; the services folder remains a placeholder.
 Do not publish requirements, fees, or processing times until Biliran sources verify them.
